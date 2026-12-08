@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zanzara Soundboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Zanzara Soundboard</h1>
+    <p class="sub">Clip audio de La Zanzara &middot; <span id="count">0</span> clip</p>
+    <div class="controls">
+      <input id="search" type="search" placeholder="Cerca per titolo o persona…" autocomplete="off" aria-label="Cerca">
+      <button id="stop" type="button" title="Ferma l'audio (Esc)">&#9632; Stop</button>
+    </div>
+    <div id="chips" class="chips" aria-label="Filtra per persona"></div>
+  </header>
+
+  <main>
+    <div id="grid" class="grid"></div>
+    <p id="empty" class="empty" hidden>Nessuna clip trovata.</p>
+    <p id="error" class="empty" hidden>Impossibile caricare catalog.json.</p>
+  </main>
+
+  <footer>
+    Materiale tratto dalla trasmissione La Zanzara di Radio24, che ne detiene i diritti.
+    Raccolta a scopo di divertimento.
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+[
+  {"tipo": "Cruciani", "titolo": "Sono Giuseppe Cruciani", "file": "audio/esempio-1.mp3", "id": ""},
+  {"tipo": "Parenzo", "titolo": "Il bottone rosso", "file": "audio/esempio-2.mp3", "id": ""},
+  {"tipo": "Richard Benson", "titolo": "Il demonio", "file": "audio/esempio-3.mp3", "id": ""},
+  {"tipo": "Spatalino", "titolo": "Topo gigio", "file": "audio/esempio-4.mp3", "id": ""},
+  {"tipo": "Parenzo", "titolo": "Miao", "file": "audio/esempio-5.mp3", "id": ""},
+  {"tipo": "Wanna Marchi", "titolo": "Ciao ciao", "file": "audio/esempio-6.mp3", "id": ""},
+  {"tipo": "Mario Giordano", "titolo": "ruspa ruspa ruspa", "file": "audio/esempio-7.mp3", "id": ""},
+  {"tipo": "intro", "titolo": "Intro definitiva", "file": "audio/esempio-8.mp3", "id": ""}
+]
