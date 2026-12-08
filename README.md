@@ -7,6 +7,7 @@ Web-app statica: un bottone per ogni clip audio de La Zanzara, con ricerca per t
 - `index.html`, `style.css`, `app.js`: l'app (nessuna dipendenza, nessuna build)
 - `catalog.json`: elenco delle clip (`tipo`, `titolo`, `file`)
 - `genera_catalog.py`: rigenera `catalog.json` dai file presenti in `audio/`
+- `manifest.webmanifest`, `sw.js`, `icons/`: installazione come app (PWA); `sw.js` mette in cache solo l'app, non gli audio
 - `audio/`: i file audio
 
 ## Aggiungere le clip
@@ -22,6 +23,10 @@ Il bottone in alto a destra di ogni clip:
 - da computer apre un riquadro con WhatsApp, Telegram, copia link e scarica audio.
 
 Il link condiviso (`?c=audio/nome.mp3`) apre la soundboard evidenziando quella clip.
+
+## Installazione come app
+
+Da Chrome su telefono: menu (tre puntini) -> *Installa app*. L'app si apre a schermo intero con la sua icona. Serve connessione per ascoltare le clip.
 
 ## Pubblicare con GitHub Pages
 

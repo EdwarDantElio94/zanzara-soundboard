@@ -217,4 +217,8 @@
       highlightShared();
     })
     .catch(() => { errorEl.hidden = false; });
+
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
+  }
 })();
