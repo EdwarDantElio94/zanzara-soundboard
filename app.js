@@ -55,6 +55,10 @@
     grid.textContent = "";
     const frag = document.createDocumentFragment();
     for (const clip of list) {
+      const wrap = document.createElement("div");
+      wrap.className = "clip-wrap";
+      wrap.dataset.file = clip.file;
+
       const b = document.createElement("button");
       b.type = "button";
       b.className = "clip";
@@ -70,11 +74,89 @@
         b.classList.add("playing");
         playingBtn = b;
       }
-      frag.appendChild(b);
+
+      const sh = document.createElement("button");
+      sh.type = "button";
+      sh.className = "share";
+      sh.title = "Condividi";
+      sh.setAttribute("aria-label", "Condividi " + clip.titolo);
+      sh.textContent = "\u2934";
+      sh.addEventListener("click", () => share(clip));
+
+      wrap.append(b, sh);
+      frag.appendChild(wrap);
     }
     grid.appendChild(frag);
     emptyEl.hidden = list.length > 0;
     countEl.textContent = clips.length;
+  }
+
+  // ---------- Condivisione ----------
+  const dlg = document.getElementById("share-dialog");
+  const dlgTitle = document.getElementById("share-title");
+  const dlgWa = document.getElementById("share-wa");
+  const dlgTg = document.getElementById("share-tg");
+  const dlgCopy = document.getElementById("share-copy");
+  const dlgFile = document.getElementById("share-file");
+  const dlgClose = document.getElementById("share-close");
+
+  function clipUrl(clip) {
+    const base = location.origin + location.pathname;
+    return base + "?c=" + encodeURIComponent(clip.file);
+  }
+
+  async function share(clip) {
+    const url = clipUrl(clip);
+    const text = `${clip.titolo} (${clip.tipo}) - La Zanzara`;
+
+    // Mobile: foglio di condivisione di sistema con il FILE audio (WhatsApp, Telegram, ...)
+    if (navigator.canShare && navigator.share) {
+      try {
+        const res = await fetch(encodeURI(clip.file));
+        if (res.ok) {
+          const blob = await res.blob();
+          const name = clip.file.split("/").pop();
+          const file = new File([blob], name, { type: blob.type || "audio/mpeg" });
+          if (navigator.canShare({ files: [file] })) {
+            await navigator.share({ files: [file], title: clip.titolo, text });
+            return;
+          }
+        }
+      } catch (e) {
+        if (e && e.name === "AbortError") return; // l'utente ha annullato
+      }
+      // niente file: prova almeno col link
+      try { await navigator.share({ title: clip.titolo, text, url }); return; }
+      catch (e) { if (e && e.name === "AbortError") return; }
+    }
+    openShareDialog(clip, text, url);
+  }
+
+  function openShareDialog(clip, text, url) {
+    dlgTitle.textContent = clip.titolo;
+    dlgWa.href = "https://wa.me/?text=" + encodeURIComponent(text + "\n" + url);
+    dlgTg.href = "https://t.me/share/url?url=" + encodeURIComponent(url) + "&text=" + encodeURIComponent(text);
+    dlgFile.href = encodeURI(clip.file);
+    dlgFile.setAttribute("download", clip.file.split("/").pop());
+    dlgCopy.textContent = "Copia link";
+    dlgCopy.onclick = async () => {
+      try { await navigator.clipboard.writeText(url); dlgCopy.textContent = "Copiato \u2713"; }
+      catch { window.prompt("Copia il link:", url); }
+    };
+    if (dlg.showModal) dlg.showModal(); else dlg.setAttribute("open", "");
+  }
+
+  dlgClose.addEventListener("click", () => dlg.close ? dlg.close() : dlg.removeAttribute("open"));
+  dlg.addEventListener("click", (e) => { if (e.target === dlg) dlg.close(); });
+
+  // Link condiviso (?c=audio/nome.mp3): evidenzia la clip (l'audio parte solo al tocco, regola dei browser)
+  function highlightShared() {
+    const wanted = new URLSearchParams(location.search).get("c");
+    if (!wanted) return;
+    const wrap = [...grid.children].find((w) => w.dataset.file === wanted);
+    if (!wrap) return;
+    wrap.classList.add("shared");
+    wrap.scrollIntoView({ block: "center" });
   }
 
   function buildChips() {
@@ -132,6 +214,7 @@
         .filter((e) => e && e.file && e.titolo)
         .map((e) => ({ titolo: e.titolo, tipo: e.tipo || "vari", file: e.file }));
       buildChips();
+      highlightShared();
     })
     .catch(() => { errorEl.hidden = false; });
 })();

@@ -1,17 +1,27 @@
 # Zanzara Soundboard
 
-Web-app statica: un bottone per ogni clip audio de La Zanzara, con ricerca per titolo/persona, filtro per persona e un solo audio alla volta.
+Web-app statica: un bottone per ogni clip audio de La Zanzara, con ricerca per titolo/persona, filtro per persona, un solo audio alla volta e condivisione (WhatsApp, Telegram, ecc.).
 
 ## Struttura
 
 - `index.html`, `style.css`, `app.js`: l'app (nessuna dipendenza, nessuna build)
 - `catalog.json`: elenco delle clip (`tipo`, `titolo`, `file`)
+- `genera_catalog.py`: rigenera `catalog.json` dai file presenti in `audio/`
 - `audio/`: i file audio
 
 ## Aggiungere le clip
 
 1. Metti gli mp3 in `audio/`.
-2. Sostituisci `catalog.json` con quello generato da `scarica_zanzara.py` (dopo la scrematura, tieni solo le righe delle clip che vuoi). Il campo `file` deve corrispondere al percorso reale, es. `audio/nome.mp3`.
+2. Copia in questa cartella il `catalog.json` generato da `scarica_zanzara.py` (contiene titolo e persona di ogni clip).
+3. Scrematura: cancella da `audio/` gli mp3 che non vuoi e lancia `python genera_catalog.py`. Toglie dal catalogo le clip senza file e aggiunge quelle nuove (titolo = nome del file, persona = "vari").
+
+## Condivisione
+
+Il bottone in alto a destra di ogni clip:
+- da telefono apre il foglio di condivisione del sistema con il file audio (WhatsApp, Telegram, ...);
+- da computer apre un riquadro con WhatsApp, Telegram, copia link e scarica audio.
+
+Il link condiviso (`?c=audio/nome.mp3`) apre la soundboard evidenziando quella clip.
 
 ## Pubblicare con GitHub Pages
 

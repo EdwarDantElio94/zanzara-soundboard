@@ -82,7 +82,11 @@ main { padding: 16px; max-width: 1200px; margin: 0 auto; }
   gap: 10px;
 }
 
+.clip-wrap { position: relative; display: flex; }
+.clip-wrap.shared .clip { outline: 2px solid var(--accent); outline-offset: 2px; }
+
 .clip {
+  flex: 1;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -118,3 +122,46 @@ footer {
 @media (max-width: 480px) {
   .grid { grid-template-columns: repeat(2, 1fr); }
 }
+
+.share {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  width: 28px;
+  height: 28px;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, .08);
+  color: var(--text);
+  font-size: 1rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.share:hover { background: var(--accent-dim); }
+.clip .title { padding-right: 26px; }
+
+dialog {
+  width: min(92vw, 360px);
+  padding: 18px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--panel);
+  color: var(--text);
+}
+dialog::backdrop { background: rgba(0, 0, 0, .6); }
+dialog h2 { margin: 0 0 14px; font-size: 1.05rem; overflow-wrap: anywhere; }
+.share-actions { display: grid; gap: 8px; }
+.share-actions a, .share-actions button, dialog .close {
+  display: block;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--panel-hi);
+  color: var(--text);
+  font: inherit;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+.share-actions a:hover, .share-actions button:hover { border-color: var(--accent); }
+dialog .close { width: 100%; margin-top: 12px; background: transparent; color: var(--muted); }
