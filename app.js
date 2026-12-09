@@ -1,6 +1,6 @@
 (() => {
-  const MAX_CHIPS = 20; // categorie mostrate come chip; le eventuali altre stanno nel menu "Altri"
-  const MIN_CLIPS = 4;  // le persone con meno clip di così finiscono nella categoria "Vari"
+  const APP_VERSION = "1.5.0"; // da tenere uguale a version.json e al ?v= in index.html
+  const MAX_CHIPS = 24;        // categorie mostrate come chip; le eventuali altre stanno nel menu "Altri"
   const VARI = "Vari";
 
   const grid = document.getElementById("grid");
@@ -11,20 +11,34 @@
   const emptyEl = document.getElementById("empty");
   const errorEl = document.getElementById("error");
 
-  const audio = new Audio();
   let clips = [];
-  let activeTipo = "";   // "" = tutte
-  let playingBtn = null;
-  let showFav = false;   // filtro "Preferiti"
+  let aliases = new Map(); // etichetta normalizzata -> persona (da persone.json)
+  let activeTipo = "";     // "" = tutte
+  let showFav = false;     // filtro "Preferiti"
   let favChip = null;
 
-  // Preferiti: salvati sul telefono (localStorage), con riserva se non disponibile
+  const norm = (s) => (s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+  const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
+
+  // ---------- Impostazioni (salvate sul telefono) ----------
+  const SET_KEY = "zanzara-impostazioni";
+  const settings = { volume: 1, overlap: false, minClips: 4, shareFormat: "ogg" };
+  try {
+    const s = JSON.parse(localStorage.getItem(SET_KEY) || "{}");
+    if (typeof s.volume === "number" && s.volume >= 0 && s.volume <= 1) settings.volume = s.volume;
+    if (typeof s.overlap === "boolean") settings.overlap = s.overlap;
+    if (Number.isInteger(s.minClips) && s.minClips >= 2 && s.minClips <= 8) settings.minClips = s.minClips;
+    if (s.shareFormat === "ogg" || s.shareFormat === "mp3") settings.shareFormat = s.shareFormat;
+  } catch (e) { /* ignora */ }
+  const saveSettings = () => { try { localStorage.setItem(SET_KEY, JSON.stringify(settings)); } catch (e) { /* ignora */ } };
+
+  // ---------- Preferiti ----------
   const FAV_KEY = "zanzara-preferiti";
   let favs = new Set();
   try { favs = new Set(JSON.parse(localStorage.getItem(FAV_KEY) || "[]")); } catch (e) { /* ignora */ }
   const saveFavs = () => { try { localStorage.setItem(FAV_KEY, JSON.stringify([...favs])); } catch (e) { /* ignora */ } };
   const favCount = () => clips.filter((c) => favs.has(c.file)).length;
-  const updateFavChip = () => { if (favChip) favChip.textContent = `\u2605 Preferiti (${favCount()})`; };
+  const updateFavChip = () => { if (favChip) favChip.textContent = `★ Preferiti (${favCount()})`; };
 
   function toggleFav(clip, star) {
     if (favs.has(clip.file)) favs.delete(clip.file); else favs.add(clip.file);
@@ -32,50 +46,61 @@
     const on = favs.has(clip.file);
     star.classList.toggle("on", on);
     star.setAttribute("aria-pressed", String(on));
-    star.textContent = on ? "\u2605" : "\u2606";
+    star.textContent = on ? "★" : "☆";
     updateFavChip();
     if (showFav) render(); // toglie dalla vista la clip appena rimossa
   }
 
-  const norm = (s) => (s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+  // ---------- Riproduzione ----------
+  const active = new Map(); // file -> Audio in riproduzione
 
-  function stopAll() {
-    audio.pause();
-    audio.currentTime = 0;
-    if (playingBtn) playingBtn.classList.remove("playing");
-    playingBtn = null;
+  const btnFor = (file) => {
+    const w = [...grid.children].find((x) => x.dataset.file === file);
+    return w ? w.querySelector(".clip") : null;
+  };
+
+  function stopOne(file) {
+    const a = active.get(file);
+    if (a) {
+      active.delete(file);
+      a.pause();
+      a.removeAttribute("src");
+      a.load();
+    }
+    const b = btnFor(file);
+    if (b) b.classList.remove("playing");
   }
 
+  function stopAll() { [...active.keys()].forEach(stopOne); }
+
   function play(btn, clip) {
-    // stesso bottone premuto di nuovo: ferma
-    if (playingBtn === btn) { stopAll(); return; }
-    stopAll();
-    audio.src = encodeURI(clip.file);
-    playingBtn = btn;
+    // stessa clip premuta di nuovo: ferma
+    if (active.has(clip.file)) { stopOne(clip.file); return; }
+    if (!settings.overlap) stopAll();
+    const a = new Audio(encodeURI(clip.file));
+    a.volume = settings.volume;
+    active.set(clip.file, a);
     btn.classList.add("playing");
     btn.classList.remove("missing");
-    audio.play().catch(() => {
-      btn.classList.remove("playing");
+    a.addEventListener("ended", () => stopOne(clip.file));
+    a.play().catch(() => {
+      if (active.get(clip.file) !== a) return; // fermata dall'utente nel frattempo
+      stopOne(clip.file);
       btn.classList.add("missing");
       btn.title = "File audio non trovato: " + clip.file;
-      playingBtn = null;
     });
   }
 
-  audio.addEventListener("ended", () => {
-    if (playingBtn) playingBtn.classList.remove("playing");
-    playingBtn = null;
-  });
-
+  // ---------- Elenco clip ----------
   function render() {
     const q = norm(search.value.trim());
     const list = clips.filter((c) =>
       (!activeTipo || c.cat === activeTipo) &&
       (!showFav || favs.has(c.file)) &&
-      (!q || norm(c.titolo).includes(q) || norm(c.tipo).includes(q))
+      (!q || norm(c.titolo).includes(q) || norm(c.label).includes(q) ||
+             norm(c.cat).includes(q) || norm(c.tipo).includes(q))
     );
 
-    playingBtn = null;
     grid.textContent = "";
     const frag = document.createDocumentFragment();
     for (const clip of list) {
@@ -94,17 +119,14 @@
       w.textContent = clip.label;
       b.append(t, w);
       b.addEventListener("click", () => play(b, clip));
-      if (audio.src && decodeURI(audio.src).endsWith(clip.file) && !audio.paused) {
-        b.classList.add("playing");
-        playingBtn = b;
-      }
+      if (active.has(clip.file)) b.classList.add("playing");
 
       const sh = document.createElement("button");
       sh.type = "button";
       sh.className = "share";
       sh.title = "Condividi";
       sh.setAttribute("aria-label", "Condividi " + clip.titolo);
-      sh.textContent = "\u2934";
+      sh.textContent = "⤴";
       sh.addEventListener("click", () => share(clip));
 
       const star = document.createElement("button");
@@ -115,7 +137,7 @@
       star.setAttribute("aria-pressed", String(isFav));
       star.setAttribute("aria-label", "Preferito: " + clip.titolo);
       star.title = "Preferito";
-      star.textContent = isFav ? "\u2605" : "\u2606";
+      star.textContent = isFav ? "★" : "☆";
       star.addEventListener("click", () => toggleFav(clip, star));
 
       wrap.append(b, star, sh);
@@ -147,20 +169,20 @@
     const url = clipUrl(clip);
     const text = `${clip.titolo} (${clip.label}) - La Zanzara`;
 
-    // Mobile: foglio di condivisione di sistema con il FILE audio (WhatsApp, Telegram, ...)
+    // Mobile: foglio di condivisione di sistema con il solo FILE audio (WhatsApp, Telegram, ...),
+    // senza testo, così sotto l'audio non compare nessuna didascalia.
     if (navigator.canShare && navigator.share) {
       try {
-        const candidates = [
-          clip.ogg && { path: clip.ogg, type: "audio/ogg" },
-          { path: clip.file, type: "audio/mpeg" },
-        ].filter(Boolean);
+        const ogg = clip.ogg && { path: clip.ogg, type: "audio/ogg" };
+        const mp3 = { path: clip.file, type: "audio/mpeg" };
+        const candidates = (settings.shareFormat === "mp3" ? [mp3, ogg] : [ogg, mp3]).filter(Boolean);
         for (const cand of candidates) {
           const res = await fetch(encodeURI(cand.path));
           if (!res.ok) continue;
           const blob = await res.blob();
           const file = new File([blob], cand.path.split("/").pop(), { type: cand.type });
           if (navigator.canShare({ files: [file] })) {
-            await navigator.share({ files: [file], title: clip.titolo, text });
+            await navigator.share({ files: [file] });
             return;
           }
         }
@@ -177,20 +199,22 @@
   function openShareDialog(clip, text, url) {
     dlgTitle.textContent = clip.titolo;
     dlgWa.href = "https://wa.me/?text=" + encodeURIComponent(text + "\n" + url);
-    dlgTg.href = "https://t.me/share/url?url=" + encodeURIComponent(url) + "&text=" + encodeURIComponent(text);
-    const dl = clip.ogg || clip.file;
+    dlgTg.href = "https://t.me/share/url?url=" + encodeURIComponent(url); // solo link, senza testo
+    const dl = (settings.shareFormat === "mp3" ? clip.file : clip.ogg) || clip.ogg || clip.file;
     dlgFile.href = encodeURI(dl);
     dlgFile.setAttribute("download", dl.split("/").pop());
     dlgCopy.textContent = "Copia link";
     dlgCopy.onclick = async () => {
-      try { await navigator.clipboard.writeText(url); dlgCopy.textContent = "Copiato \u2713"; }
+      try { await navigator.clipboard.writeText(url); dlgCopy.textContent = "Copiato ✓"; }
       catch { window.prompt("Copia il link:", url); }
     };
-    if (dlg.showModal) dlg.showModal(); else dlg.setAttribute("open", "");
+    openDialog(dlg);
   }
 
-  dlgClose.addEventListener("click", () => dlg.close ? dlg.close() : dlg.removeAttribute("open"));
-  dlg.addEventListener("click", (e) => { if (e.target === dlg) dlg.close(); });
+  function openDialog(d) { if (d.showModal) d.showModal(); else d.setAttribute("open", ""); }
+  function closeDialog(d) { if (d.close) d.close(); else d.removeAttribute("open"); }
+  dlgClose.addEventListener("click", () => closeDialog(dlg));
+  dlg.addEventListener("click", (e) => { if (e.target === dlg) closeDialog(dlg); });
 
   // Link condiviso (?c=audio/nome.mp3): evidenzia la clip (l'audio parte solo al tocco, regola dei browser)
   function highlightShared() {
@@ -202,20 +226,34 @@
     wrap.scrollIntoView({ block: "center" });
   }
 
-  // Categoria per il filtro: "vari"/"varie" e le persone con poche clip vanno in "Vari".
-  // Sulla clip resta comunque scritta la persona originale.
+  // ---------- Categorie ----------
+  // Etichetta mostrata sulla clip: senza "vari/varie" davanti al nome e senza "?" finale.
+  const isGeneric = (t) => /^varie?$/i.test(t.trim());
+  const cleanLabel = (t) => cap(t.trim().replace(/^varie?\s+/i, "").replace(/\s*\?+\s*$/, "").trim());
+
+  // Persona per il filtro: se l'etichetta ha più persone ("Spatalino Parenzo") vale la prima,
+  // come indicato in persone.json. Le persone con poche clip finiscono in "Vari".
   function assignCategories() {
-    const isVari = (t) => /^varie?$/.test(norm(t.trim()));
-    const counts = new Map();
-    for (const c of clips) if (!isVari(c.tipo)) counts.set(c.tipo, (counts.get(c.tipo) || 0) + 1);
+    const spelling = new Map(); // chiave -> Map(grafia -> n)
+    const counts = new Map();   // chiave -> n clip
     for (const c of clips) {
-      const generic = isVari(c.tipo) || counts.get(c.tipo) < MIN_CLIPS;
-      c.cat = generic ? VARI : c.tipo;
-      c.label = isVari(c.tipo) ? VARI : c.tipo;
+      const generic = isGeneric(c.tipo);
+      c.label = generic ? VARI : cleanLabel(c.tipo);
+      const persona = generic ? "" : (aliases.get(norm(c.label)) || c.label);
+      c.key = norm(persona).trim();
+      if (!c.key) continue;
+      counts.set(c.key, (counts.get(c.key) || 0) + 1);
+      const sp = spelling.get(c.key) || new Map();
+      sp.set(persona, (sp.get(persona) || 0) + 1);
+      spelling.set(c.key, sp);
+    }
+    const nameOf = (key) => cap([...spelling.get(key).entries()].sort((a, b) => b[1] - a[1])[0][0]);
+    for (const c of clips) {
+      c.cat = (!c.key || counts.get(c.key) < settings.minClips) ? VARI : nameOf(c.key);
     }
   }
 
-  function buildChips() {
+  function buildChips(keep) {
     const counts = new Map();
     for (const c of clips) counts.set(c.cat, (counts.get(c.cat) || 0) + 1);
     const sorted = [...counts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "it"));
@@ -239,7 +277,7 @@
     favChip = document.createElement("button");
     favChip.type = "button";
     favChip.className = "chip fav";
-    favChip.setAttribute("aria-pressed", "false");
+    favChip.setAttribute("aria-pressed", String(showFav));
     favChip.addEventListener("click", () => {
       showFav = !showFav;
       favChip.setAttribute("aria-pressed", String(showFav));
@@ -268,16 +306,132 @@
       if (sel) sel.value = rest.includes(value) ? value : "";
       render();
     }
-    setTipo("");
+    setTipo(keep && counts.has(keep) ? keep : "");
   }
 
+  // ---------- Aggiornamenti ----------
+  const updateBar = document.getElementById("update-bar");
+  const updateNow = document.getElementById("update-now");
+  let lastCheck = 0;
+  let newVersion = null;
+
+  async function fetchRemoteVersion() {
+    try {
+      const r = await fetch("version.json?t=" + Date.now(), { cache: "no-store" });
+      if (!r.ok) return null;
+      const v = (await r.json()).version;
+      return typeof v === "string" ? v : null;
+    } catch (e) { return null; }
+  }
+
+  async function checkUpdate() {
+    lastCheck = Date.now();
+    const v = await fetchRemoteVersion();
+    if (v === null) return { state: "error" };
+    if (v !== APP_VERSION) {
+      newVersion = v;
+      updateBar.hidden = false;
+      return { state: "new", version: v };
+    }
+    newVersion = null;
+    updateBar.hidden = true;
+    return { state: "ok" };
+  }
+
+  async function applyUpdate() {
+    try {
+      if (navigator.serviceWorker) {
+        const regs = await navigator.serviceWorker.getRegistrations();
+        await Promise.all(regs.map((r) => r.unregister()));
+      }
+      if (window.caches) {
+        const keys = await caches.keys();
+        await Promise.all(keys.map((k) => caches.delete(k)));
+      }
+    } catch (e) { /* ricarica comunque */ }
+    location.reload();
+  }
+
+  updateNow.addEventListener("click", applyUpdate);
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState === "visible" && Date.now() - lastCheck > 30000) checkUpdate();
+  });
+
+  // ---------- Finestra impostazioni ----------
+  const setDlg = document.getElementById("settings-dialog");
+  const setVolume = document.getElementById("set-volume");
+  const setVolumeOut = document.getElementById("set-volume-out");
+  const setVolumeNote = document.getElementById("set-volume-note");
+  const setOverlap = document.getElementById("set-overlap");
+  const setVari = document.getElementById("set-vari");
+  const setFormat = document.getElementById("set-format");
+  const setClearFav = document.getElementById("set-clear-fav");
+  const setUpdate = document.getElementById("set-update");
+  const setUpdateStatus = document.getElementById("set-update-status");
+
+  document.getElementById("app-version").textContent = APP_VERSION;
+  if (/iP(hone|ad|od)/.test(navigator.userAgent)) setVolumeNote.hidden = false;
+  for (let n = 2; n <= 8; n++) setVari.add(new Option(`${n} clip`, String(n)));
+
+  function syncSettingsUI() {
+    setVolume.value = String(Math.round(settings.volume * 100));
+    setVolumeOut.textContent = Math.round(settings.volume * 100) + "%";
+    setOverlap.checked = settings.overlap;
+    setVari.value = String(settings.minClips);
+    setFormat.value = settings.shareFormat;
+    setUpdate.textContent = newVersion ? "Aggiorna ora" : "Controlla aggiornamenti";
+    setUpdateStatus.textContent = newVersion ? `Nuova versione ${newVersion} disponibile.` : "";
+  }
+
+  document.getElementById("settings-btn").addEventListener("click", () => { syncSettingsUI(); openDialog(setDlg); });
+  document.getElementById("set-close").addEventListener("click", () => closeDialog(setDlg));
+  setDlg.addEventListener("click", (e) => { if (e.target === setDlg) closeDialog(setDlg); });
+
+  setVolume.addEventListener("input", () => {
+    settings.volume = Number(setVolume.value) / 100;
+    setVolumeOut.textContent = setVolume.value + "%";
+    active.forEach((a) => { a.volume = settings.volume; });
+    saveSettings();
+  });
+  setOverlap.addEventListener("change", () => { settings.overlap = setOverlap.checked; saveSettings(); });
+  setFormat.addEventListener("change", () => { settings.shareFormat = setFormat.value; saveSettings(); });
+  setVari.addEventListener("change", () => {
+    settings.minClips = Number(setVari.value);
+    saveSettings();
+    assignCategories();
+    buildChips(activeTipo);
+  });
+  setClearFav.addEventListener("click", () => {
+    if (!favs.size || !window.confirm("Togliere tutti i preferiti?")) return;
+    favs.clear();
+    saveFavs();
+    updateFavChip();
+    render();
+  });
+  setUpdate.addEventListener("click", async () => {
+    if (newVersion) { applyUpdate(); return; }
+    setUpdateStatus.textContent = "Controllo…";
+    const r = await checkUpdate();
+    if (r.state === "new") { syncSettingsUI(); }
+    else if (r.state === "ok") { setUpdateStatus.textContent = "Sei aggiornato."; }
+    else { setUpdateStatus.textContent = "Impossibile controllare: sei offline?"; }
+  });
+
+  // ---------- Avvio ----------
   search.addEventListener("input", render);
   stopBtn.addEventListener("click", stopAll);
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") stopAll(); });
 
-  fetch("catalog.json", { cache: "no-cache" })
-    .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
-    .then((data) => {
+  const getJson = (url, fallback) =>
+    fetch(url, { cache: "no-cache" })
+      .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .catch(() => fallback);
+
+  Promise.all([getJson("catalog.json", null), getJson("persone.json", {})])
+    .then(([data, persone]) => {
+      if (!Array.isArray(data)) throw new Error("catalogo");
+      aliases = new Map(Object.entries(persone || {}).filter(([k]) => !k.startsWith("_"))
+        .map(([k, v]) => [norm(k.trim()), String(v)]));
       clips = data
         .filter((e) => e && e.file && e.titolo)
         .map((e) => ({ titolo: e.titolo, tipo: e.tipo || "vari", file: e.file, ogg: e.ogg || "" }));
@@ -290,4 +444,5 @@
   if ("serviceWorker" in navigator) {
     window.addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
   }
+  window.addEventListener("load", () => setTimeout(checkUpdate, 1500));
 })();

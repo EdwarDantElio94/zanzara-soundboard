@@ -10,15 +10,21 @@
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="Zanzara">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=1.5.0">
 </head>
 <body>
+  <div id="update-bar" class="update-bar" hidden>
+    <span>Nuova versione disponibile</span>
+    <button id="update-now" type="button">Aggiorna</button>
+  </div>
+
   <header>
     <h1>Zanzara Soundboard</h1>
     <p class="sub">Clip audio de La Zanzara &middot; <span id="count">0</span> clip</p>
     <div class="controls">
       <input id="search" type="search" placeholder="Cerca per titolo o persona…" autocomplete="off" aria-label="Cerca">
       <button id="stop" type="button" title="Ferma l'audio (Esc)">&#9632; Stop</button>
+      <button id="settings-btn" type="button" title="Impostazioni" aria-label="Impostazioni">&#9881;&#xFE0E;</button>
     </div>
     <div id="chips" class="chips" aria-label="Filtra per persona"></div>
   </header>
@@ -45,6 +51,47 @@
     <button id="share-close" type="button" class="close">Chiudi</button>
   </dialog>
 
-  <script src="app.js"></script>
+  <dialog id="settings-dialog">
+    <h2>Impostazioni</h2>
+
+    <div class="set-row">
+      <label for="set-volume">Volume <output id="set-volume-out"></output></label>
+      <input id="set-volume" type="range" min="0" max="100" step="5">
+    </div>
+    <p id="set-volume-note" class="set-note" hidden>Su iPhone il volume si regola con i tasti del telefono.</p>
+
+    <div class="set-row">
+      <label for="set-overlap">Più audio insieme</label>
+      <input id="set-overlap" type="checkbox">
+    </div>
+
+    <div class="set-row">
+      <label for="set-vari">Metti in &laquo;Vari&raquo; le persone con meno di</label>
+      <select id="set-vari"></select>
+    </div>
+
+    <div class="set-row">
+      <label for="set-format">Condividi come</label>
+      <select id="set-format">
+        <option value="ogg">.ogg (consigliato)</option>
+        <option value="mp3">.mp3</option>
+      </select>
+    </div>
+
+    <div class="set-row">
+      <span>Preferiti</span>
+      <button id="set-clear-fav" type="button">Azzera</button>
+    </div>
+
+    <div class="set-row">
+      <span>Versione <b id="app-version"></b></span>
+      <button id="set-update" type="button">Controlla aggiornamenti</button>
+    </div>
+    <p id="set-update-status" class="set-note" aria-live="polite"></p>
+
+    <button id="set-close" type="button" class="close">Chiudi</button>
+  </dialog>
+
+  <script src="app.js?v=1.5.0"></script>
 </body>
 </html>

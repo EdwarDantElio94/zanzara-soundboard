@@ -8,6 +8,8 @@ Web-app statica: un bottone per ogni clip audio de La Zanzara, con ricerca per t
 - `catalog.json`: elenco delle clip (`tipo`, `titolo`, `file`)
 - `genera_catalog.py`: rigenera `catalog.json` dai file presenti in `audio/`
 - `manifest.webmanifest`, `sw.js`, `icons/`: installazione come app (PWA); `sw.js` mette in cache solo l'app, non gli audio
+- `persone.json`: etichette con più persone -> persona principale (modificabile a mano)
+- `version.json`: versione dell'app, per l'avviso "nuova versione disponibile"
 - `audio/`: i file audio (mp3), usati per l'ascolto
 - `ogg/`: gli stessi audio in formato .ogg (Opus), usati quando condividi una clip
 
@@ -49,4 +51,9 @@ Le clip sono tratte dalla trasmissione La Zanzara di Radio24, che ne detiene i d
 
 ## Categorie
 
-Nel filtro, "vari", "varie" e le persone con meno di 4 clip finiscono nella categoria **Vari**. Sulla clip resta scritta la persona originale. La soglia è `MIN_CLIPS` in `app.js`.
+Nel filtro, "vari", "varie" e le persone con poche clip (meno di 4, modificabile dalle Impostazioni) finiscono nella categoria **Vari**. Sulla clip resta scritta la persona, senza "varie" davanti. Se l'etichetta ha più persone (es. "Spatalino Parenzo") la clip compare sotto la prima, come indicato in `persone.json`.
+
+## Rilasciare una nuova versione
+
+Per far comparire l'avviso "Nuova versione disponibile" sul telefono, cambia lo stesso numero in tre posti:
+`version.json`, `APP_VERSION` in `app.js` e `?v=` nelle due righe di `index.html`.
