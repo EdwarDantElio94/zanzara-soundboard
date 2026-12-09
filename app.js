@@ -13,6 +13,27 @@
   let clips = [];
   let activeTipo = "";   // "" = tutte
   let playingBtn = null;
+  let showFav = false;   // filtro "Preferiti"
+  let favChip = null;
+
+  // Preferiti: salvati sul telefono (localStorage), con riserva se non disponibile
+  const FAV_KEY = "zanzara-preferiti";
+  let favs = new Set();
+  try { favs = new Set(JSON.parse(localStorage.getItem(FAV_KEY) || "[]")); } catch (e) { /* ignora */ }
+  const saveFavs = () => { try { localStorage.setItem(FAV_KEY, JSON.stringify([...favs])); } catch (e) { /* ignora */ } };
+  const favCount = () => clips.filter((c) => favs.has(c.file)).length;
+  const updateFavChip = () => { if (favChip) favChip.textContent = `\u2605 Preferiti (${favCount()})`; };
+
+  function toggleFav(clip, star) {
+    if (favs.has(clip.file)) favs.delete(clip.file); else favs.add(clip.file);
+    saveFavs();
+    const on = favs.has(clip.file);
+    star.classList.toggle("on", on);
+    star.setAttribute("aria-pressed", String(on));
+    star.textContent = on ? "\u2605" : "\u2606";
+    updateFavChip();
+    if (showFav) render(); // toglie dalla vista la clip appena rimossa
+  }
 
   const norm = (s) => (s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
 
@@ -48,6 +69,7 @@
     const q = norm(search.value.trim());
     const list = clips.filter((c) =>
       (!activeTipo || c.tipo === activeTipo) &&
+      (!showFav || favs.has(c.file)) &&
       (!q || norm(c.titolo).includes(q) || norm(c.tipo).includes(q))
     );
 
@@ -83,10 +105,24 @@
       sh.textContent = "\u2934";
       sh.addEventListener("click", () => share(clip));
 
-      wrap.append(b, sh);
+      const star = document.createElement("button");
+      star.type = "button";
+      star.className = "star";
+      const isFav = favs.has(clip.file);
+      star.classList.toggle("on", isFav);
+      star.setAttribute("aria-pressed", String(isFav));
+      star.setAttribute("aria-label", "Preferito: " + clip.titolo);
+      star.title = "Preferito";
+      star.textContent = isFav ? "\u2605" : "\u2606";
+      star.addEventListener("click", () => toggleFav(clip, star));
+
+      wrap.append(b, star, sh);
       frag.appendChild(wrap);
     }
     grid.appendChild(frag);
+    emptyEl.textContent = showFav && !favs.size
+      ? "Nessun preferito: tocca la stella su una clip per aggiungerla."
+      : "Nessuna clip trovata.";
     emptyEl.hidden = list.length > 0;
     countEl.textContent = clips.length;
   }
@@ -179,6 +215,18 @@
       chipsBox.appendChild(b);
       chips.push(b);
     };
+
+    favChip = document.createElement("button");
+    favChip.type = "button";
+    favChip.className = "chip fav";
+    favChip.setAttribute("aria-pressed", "false");
+    favChip.addEventListener("click", () => {
+      showFav = !showFav;
+      favChip.setAttribute("aria-pressed", String(showFav));
+      render();
+    });
+    chipsBox.appendChild(favChip);
+    updateFavChip();
 
     mk("Tutti", "");
     top.forEach((t) => mk(`${t} (${counts.get(t)})`, t));

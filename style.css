@@ -57,9 +57,19 @@ h1 { margin: 0; font-size: 1.4rem; letter-spacing: .02em; }
 
 .chips {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   gap: 6px;
-  margin-top: 10px;
+  margin: 10px -16px 0;
+  padding: 0 16px 2px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+.chips::-webkit-scrollbar { display: none; }
+.chip { flex: 0 0 auto; white-space: nowrap; }
+.chip.fav[aria-pressed="true"] { background: #b8860b; border-color: #b8860b; }
+@media (min-width: 760px) {
+  .chips { flex-wrap: wrap; overflow: visible; margin: 10px 0 0; padding: 0; }
 }
 .chip {
   padding: 4px 11px;
@@ -138,7 +148,23 @@ footer {
   cursor: pointer;
 }
 .share:hover { background: var(--accent-dim); }
-.clip .title { padding-right: 26px; }
+.star {
+  position: absolute;
+  top: 6px;
+  right: 40px;
+  width: 28px;
+  height: 28px;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, .08);
+  color: var(--muted);
+  font-size: 1.05rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.star:hover { background: var(--accent-dim); color: var(--text); }
+.star.on { color: #ffd23f; }
+.clip .title { padding-right: 62px; }
 
 dialog {
   width: min(92vw, 360px);
