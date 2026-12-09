@@ -1,6 +1,6 @@
 // Service worker minimo: tiene in cache solo i file dell'app (non gli audio),
 // con rete prima e cache come riserva, così gli aggiornamenti arrivano subito.
-const CACHE = "zanzara-v1";
+const CACHE = "zanzara-v2";
 const SHELL = ["./", "index.html", "style.css", "app.js", "manifest.webmanifest",
                "icons/icon-192.png", "icons/icon-512.png"];
 
@@ -19,9 +19,9 @@ self.addEventListener("activate", (e) => {
 self.addEventListener("fetch", (e) => {
   const req = e.request;
   const url = new URL(req.url);
-  // Gli audio (e le richieste Range) vanno direttamente alla rete.
+  // Gli audio (mp3 e ogg, e le richieste Range) vanno direttamente alla rete.
   if (req.method !== "GET" || url.origin !== location.origin ||
-      url.pathname.includes("/audio/") || req.headers.has("range")) return;
+      url.pathname.includes("/audio/") || url.pathname.includes("/ogg/") || req.headers.has("range")) return;
 
   e.respondWith(
     fetch(req)

@@ -7,6 +7,7 @@ Uso (dalla cartella della repo):
 
 - Le clip già presenti nel catalogo mantengono tipo e titolo.
 - I file nuovi (non nel catalogo) ricevono come titolo il nome del file e tipo "vari".
+- Se esiste ogg/<stesso nome>.ogg, la voce riceve il campo "ogg" (usato per la condivisione).
 - Le voci i cui file non esistono più in audio/ vengono tolte:
   per la scrematura basta cancellare gli mp3 che non vuoi e rilanciare lo script.
 """
@@ -30,6 +31,14 @@ for p in files:
         out.append(old[rel])
     else:
         out.append({"tipo": "vari", "titolo": p.stem, "file": rel, "id": ""})
+
+OGG_DIR = Path("ogg")
+for e in out:
+    ogg = OGG_DIR / (Path(e["file"]).stem + ".ogg")
+    if ogg.exists():
+        e["ogg"] = ogg.as_posix()
+    else:
+        e.pop("ogg", None)
 
 CATALOG.write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
 kept = sum(1 for e in out if e["file"] in old)

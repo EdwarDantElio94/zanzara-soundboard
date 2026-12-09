@@ -8,7 +8,8 @@ Web-app statica: un bottone per ogni clip audio de La Zanzara, con ricerca per t
 - `catalog.json`: elenco delle clip (`tipo`, `titolo`, `file`)
 - `genera_catalog.py`: rigenera `catalog.json` dai file presenti in `audio/`
 - `manifest.webmanifest`, `sw.js`, `icons/`: installazione come app (PWA); `sw.js` mette in cache solo l'app, non gli audio
-- `audio/`: i file audio
+- `audio/`: i file audio (mp3), usati per l'ascolto
+- `ogg/`: gli stessi audio in formato .ogg (Opus), usati quando condividi una clip
 
 ## Aggiungere le clip
 
@@ -45,3 +46,7 @@ poi apri http://localhost:8000.
 ## Diritti
 
 Le clip sono tratte dalla trasmissione La Zanzara di Radio24, che ne detiene i diritti. Raccolta a scopo di divertimento.
+
+## Categorie
+
+Nel filtro, "vari", "varie" e le persone con meno di 4 clip finiscono nella categoria **Vari**. Sulla clip resta scritta la persona originale. La soglia è `MIN_CLIPS` in `app.js`.

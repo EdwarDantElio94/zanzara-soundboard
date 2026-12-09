@@ -1,5 +1,7 @@
 (() => {
-  const MAX_CHIPS = 10; // persone più frequenti mostrate come chip; le altre stanno nel menu
+  const MAX_CHIPS = 20; // categorie mostrate come chip; le eventuali altre stanno nel menu "Altri"
+  const MIN_CLIPS = 4;  // le persone con meno clip di così finiscono nella categoria "Vari"
+  const VARI = "Vari";
 
   const grid = document.getElementById("grid");
   const search = document.getElementById("search");
@@ -68,7 +70,7 @@
   function render() {
     const q = norm(search.value.trim());
     const list = clips.filter((c) =>
-      (!activeTipo || c.tipo === activeTipo) &&
+      (!activeTipo || c.cat === activeTipo) &&
       (!showFav || favs.has(c.file)) &&
       (!q || norm(c.titolo).includes(q) || norm(c.tipo).includes(q))
     );
@@ -89,7 +91,7 @@
       t.textContent = clip.titolo;
       const w = document.createElement("span");
       w.className = "who";
-      w.textContent = clip.tipo;
+      w.textContent = clip.label;
       b.append(t, w);
       b.addEventListener("click", () => play(b, clip));
       if (audio.src && decodeURI(audio.src).endsWith(clip.file) && !audio.paused) {
@@ -143,16 +145,20 @@
 
   async function share(clip) {
     const url = clipUrl(clip);
-    const text = `${clip.titolo} (${clip.tipo}) - La Zanzara`;
+    const text = `${clip.titolo} (${clip.label}) - La Zanzara`;
 
     // Mobile: foglio di condivisione di sistema con il FILE audio (WhatsApp, Telegram, ...)
     if (navigator.canShare && navigator.share) {
       try {
-        const res = await fetch(encodeURI(clip.file));
-        if (res.ok) {
+        const candidates = [
+          clip.ogg && { path: clip.ogg, type: "audio/ogg" },
+          { path: clip.file, type: "audio/mpeg" },
+        ].filter(Boolean);
+        for (const cand of candidates) {
+          const res = await fetch(encodeURI(cand.path));
+          if (!res.ok) continue;
           const blob = await res.blob();
-          const name = clip.file.split("/").pop();
-          const file = new File([blob], name, { type: blob.type || "audio/mpeg" });
+          const file = new File([blob], cand.path.split("/").pop(), { type: cand.type });
           if (navigator.canShare({ files: [file] })) {
             await navigator.share({ files: [file], title: clip.titolo, text });
             return;
@@ -172,8 +178,9 @@
     dlgTitle.textContent = clip.titolo;
     dlgWa.href = "https://wa.me/?text=" + encodeURIComponent(text + "\n" + url);
     dlgTg.href = "https://t.me/share/url?url=" + encodeURIComponent(url) + "&text=" + encodeURIComponent(text);
-    dlgFile.href = encodeURI(clip.file);
-    dlgFile.setAttribute("download", clip.file.split("/").pop());
+    const dl = clip.ogg || clip.file;
+    dlgFile.href = encodeURI(dl);
+    dlgFile.setAttribute("download", dl.split("/").pop());
     dlgCopy.textContent = "Copia link";
     dlgCopy.onclick = async () => {
       try { await navigator.clipboard.writeText(url); dlgCopy.textContent = "Copiato \u2713"; }
@@ -195,9 +202,22 @@
     wrap.scrollIntoView({ block: "center" });
   }
 
+  // Categoria per il filtro: "vari"/"varie" e le persone con poche clip vanno in "Vari".
+  // Sulla clip resta comunque scritta la persona originale.
+  function assignCategories() {
+    const isVari = (t) => /^varie?$/.test(norm(t.trim()));
+    const counts = new Map();
+    for (const c of clips) if (!isVari(c.tipo)) counts.set(c.tipo, (counts.get(c.tipo) || 0) + 1);
+    for (const c of clips) {
+      const generic = isVari(c.tipo) || counts.get(c.tipo) < MIN_CLIPS;
+      c.cat = generic ? VARI : c.tipo;
+      c.label = isVari(c.tipo) ? VARI : c.tipo;
+    }
+  }
+
   function buildChips() {
     const counts = new Map();
-    for (const c of clips) counts.set(c.tipo, (counts.get(c.tipo) || 0) + 1);
+    for (const c of clips) counts.set(c.cat, (counts.get(c.cat) || 0) + 1);
     const sorted = [...counts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "it"));
     const top = sorted.slice(0, MAX_CHIPS).map(([t]) => t);
     const rest = sorted.slice(MAX_CHIPS).map(([t]) => t).sort((a, b) => a.localeCompare(b, "it"));
@@ -260,7 +280,8 @@
     .then((data) => {
       clips = data
         .filter((e) => e && e.file && e.titolo)
-        .map((e) => ({ titolo: e.titolo, tipo: e.tipo || "vari", file: e.file }));
+        .map((e) => ({ titolo: e.titolo, tipo: e.tipo || "vari", file: e.file, ogg: e.ogg || "" }));
+      assignCategories();
       buildChips();
       highlightShared();
     })
