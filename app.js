@@ -1,5 +1,5 @@
 (() => {
-  const APP_VERSION = "1.6.0"; // da tenere uguale a version.json e al ?v= in index.html
+  const APP_VERSION = "1.6.1"; // da tenere uguale a version.json e al ?v= in index.html
   const MAX_CHIPS = 24;        // categorie mostrate come chip; le eventuali altre stanno nel menu "Altri"
   const VARI = "Vari";
 
