@@ -1,7 +1,7 @@
 // Service worker minimo: tiene in cache solo i file dell'app (non gli audio),
 // con rete prima e cache come riserva. Chiede sempre al server se i file sono cambiati
 // (cache: "no-cache"), così GitHub Pages non serve per minuti una versione vecchia.
-const CACHE = "zanzara-v3";
+const CACHE = "zanzara-v4";
 const SHELL = ["./", "index.html", "style.css", "app.js", "manifest.webmanifest",
                "icons/icon-192.png", "icons/icon-512.png"];
 
