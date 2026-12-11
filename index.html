@@ -10,7 +10,7 @@
   <link rel="apple-touch-icon" href="icons/apple-touch-icon-v2.png">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="Zanzara">
-  <link rel="stylesheet" href="style.css?v=1.6.1">
+  <link rel="stylesheet" href="style.css?v=1.7.0">
 </head>
 <body>
   <div id="update-bar" class="update-bar" hidden>
@@ -34,6 +34,8 @@
     <p id="empty" class="empty" hidden>Nessuna clip trovata.</p>
     <p id="error" class="empty" hidden>Impossibile caricare catalog.json.</p>
   </main>
+
+  <button id="to-top" class="to-top" type="button" aria-label="Torna su" hidden>&uarr;</button>
 
   <footer>
     Materiale tratto dalla trasmissione La Zanzara di Radio24, che ne detiene i diritti.
@@ -66,6 +68,11 @@
     </div>
 
     <div class="set-row">
+      <label for="set-loop">Ripeti in loop</label>
+      <input id="set-loop" type="checkbox">
+    </div>
+
+    <div class="set-row">
       <label for="set-vari">Metti in &laquo;Vari&raquo; le persone con meno di</label>
       <select id="set-vari"></select>
     </div>
@@ -84,6 +91,11 @@
     </div>
 
     <div class="set-row">
+      <span>Recenti e più usate</span>
+      <button id="set-clear-use" type="button">Azzera</button>
+    </div>
+
+    <div class="set-row">
       <span>Versione <b id="app-version"></b></span>
       <button id="set-update" type="button">Controlla aggiornamenti</button>
     </div>
@@ -92,6 +104,6 @@
     <button id="set-close" type="button" class="close">Chiudi</button>
   </dialog>
 
-  <script src="app.js?v=1.6.1"></script>
+  <script src="app.js?v=1.7.0"></script>
 </body>
 </html>

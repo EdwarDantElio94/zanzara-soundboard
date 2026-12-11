@@ -53,6 +53,10 @@ Le clip sono tratte dalla trasmissione La Zanzara di Radio24, che ne detiene i d
 
 Nel filtro, "vari", "varie" e le persone con poche clip (meno di 4, modificabile dalle Impostazioni) finiscono nella categoria **Vari**. Sulla clip resta scritta la persona, senza "varie" davanti. Se l'etichetta ha più persone (es. "Spatalino Parenzo") la clip compare sotto la prima, come indicato in `persone.json`.
 
+## Funzioni
+
+Ricerca, filtri per persona, preferiti (★), **Recenti** e **Più usate** (cronologia salvata solo sul telefono, azzerabile dalle Impostazioni), durata su ogni clip, barra di avanzamento sulla clip in riproduzione, ripeti in loop (Impostazioni), pulsante "torna su".
+
 ## Rilasciare una nuova versione
 
 Per far comparire l'avviso "Nuova versione disponibile" sul telefono, cambia lo stesso numero in tre posti:

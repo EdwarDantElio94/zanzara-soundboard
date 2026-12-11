@@ -7,11 +7,13 @@ Uso (dalla cartella della repo):
 
 - Le clip già presenti nel catalogo mantengono tipo e titolo.
 - I file nuovi (non nel catalogo) ricevono come titolo il nome del file e tipo "vari".
+- Il campo "durata" (secondi) viene conservato; per le clip nuove lo calcola ffprobe, se installato.
 - Se esiste ogg/<stesso nome>.ogg, la voce riceve il campo "ogg" (usato per la condivisione).
 - Le voci i cui file non esistono più in audio/ vengono tolte:
   per la scrematura basta cancellare gli mp3 che non vuoi e rilanciare lo script.
 """
 import json
+import subprocess
 from pathlib import Path
 
 AUDIO_DIR = Path("audio")
@@ -32,6 +34,15 @@ for p in files:
     else:
         out.append({"tipo": "vari", "titolo": p.stem, "file": rel, "id": ""})
 
+def durata(path):
+    try:
+        r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path],
+                           capture_output=True, text=True, timeout=30)
+        return round(float(r.stdout.strip()), 1)
+    except Exception:
+        return None
+
+
 OGG_DIR = Path("ogg")
 for e in out:
     ogg = OGG_DIR / (Path(e["file"]).stem + ".ogg")
@@ -39,6 +50,10 @@ for e in out:
         e["ogg"] = ogg.as_posix()
     else:
         e.pop("ogg", None)
+    if "durata" not in e:
+        d = durata(e["file"])
+        if d is not None:
+            e["durata"] = d
 
 CATALOG.write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
 kept = sum(1 for e in out if e["file"] in old)

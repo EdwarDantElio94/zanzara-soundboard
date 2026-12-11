@@ -1,7 +1,11 @@
 (() => {
-  const APP_VERSION = "1.6.1"; // da tenere uguale a version.json e al ?v= in index.html
+  const APP_VERSION = "1.7.0"; // da tenere uguale a version.json e al ?v= in index.html
   const MAX_CHIPS = 24;        // categorie mostrate come chip; le eventuali altre stanno nel menu "Altri"
   const VARI = "Vari";
+  const VIEW_RECENT = "@recenti"; // viste speciali, al posto di una categoria
+  const VIEW_TOP = "@piu-usate";
+  const VIEW_MAX = 30;            // quante clip mostrano "Recenti" e "Più usate"
+  const isView = (v) => v === VIEW_RECENT || v === VIEW_TOP;
 
   const grid = document.getElementById("grid");
   const search = document.getElementById("search");
@@ -10,23 +14,31 @@
   const countEl = document.getElementById("count");
   const emptyEl = document.getElementById("empty");
   const errorEl = document.getElementById("error");
+  const toTop = document.getElementById("to-top");
 
   let clips = [];
-  let aliases = new Map(); // etichetta normalizzata -> persona (da persone.json)
-  let activeTipo = "";     // "" = tutte
-  let showFav = false;     // filtro "Preferiti"
+  const clipByFile = new Map();
+  const btnMap = new Map(); // file -> bottone della clip attualmente a schermo
+  let aliases = new Map();  // etichetta normalizzata -> persona (da persone.json)
+  let activeTipo = "";      // "" = tutte, oppure categoria, oppure una vista speciale
+  let showFav = false;      // filtro "Preferiti"
   let favChip = null;
 
   const norm = (s) => (s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
   const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
+  const fmtDur = (sec) => {
+    const s = Math.max(1, Math.round(sec));
+    return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0");
+  };
 
   // ---------- Impostazioni (salvate sul telefono) ----------
   const SET_KEY = "zanzara-impostazioni";
-  const settings = { volume: 1, overlap: false, minClips: 4, shareFormat: "ogg" };
+  const settings = { volume: 1, overlap: false, loop: false, minClips: 4, shareFormat: "ogg" };
   try {
     const s = JSON.parse(localStorage.getItem(SET_KEY) || "{}");
     if (typeof s.volume === "number" && s.volume >= 0 && s.volume <= 1) settings.volume = s.volume;
     if (typeof s.overlap === "boolean") settings.overlap = s.overlap;
+    if (typeof s.loop === "boolean") settings.loop = s.loop;
     if (Number.isInteger(s.minClips) && s.minClips >= 2 && s.minClips <= 8) settings.minClips = s.minClips;
     if (s.shareFormat === "ogg" || s.shareFormat === "mp3") settings.shareFormat = s.shareFormat;
   } catch (e) { /* ignora */ }
@@ -51,13 +63,36 @@
     if (showFav) render(); // toglie dalla vista la clip appena rimossa
   }
 
+  // ---------- Cronologia (Recenti e Più usate), solo su questo telefono ----------
+  const USE_KEY = "zanzara-uso";
+  let usage = {}; // file -> { n: volte suonata, t: ultima volta }
+  try {
+    const u = JSON.parse(localStorage.getItem(USE_KEY) || "{}");
+    if (u && typeof u === "object" && !Array.isArray(u)) usage = u;
+  } catch (e) { /* ignora */ }
+  const saveUsage = () => { try { localStorage.setItem(USE_KEY, JSON.stringify(usage)); } catch (e) { /* ignora */ } };
+  function recordPlay(file) {
+    const u = usage[file] || { n: 0, t: 0 };
+    usage[file] = { n: u.n + 1, t: Date.now() };
+    saveUsage();
+  }
+
   // ---------- Riproduzione ----------
   const active = new Map(); // file -> Audio in riproduzione
+  let raf = 0;
 
-  const btnFor = (file) => {
-    const w = [...grid.children].find((x) => x.dataset.file === file);
-    return w ? w.querySelector(".clip") : null;
-  };
+  // barra di avanzamento sulla clip che suona
+  function tick() {
+    for (const [file, a] of active) {
+      const b = btnMap.get(file);
+      if (!b) continue;
+      const clip = clipByFile.get(file);
+      const d = Number.isFinite(a.duration) && a.duration > 0 ? a.duration : (clip && clip.durata) || 0;
+      b.style.setProperty("--p", d ? Math.min(1, a.currentTime / d).toFixed(3) : "0");
+    }
+    raf = active.size ? requestAnimationFrame(tick) : 0;
+  }
+  const startTick = () => { if (!raf) raf = requestAnimationFrame(tick); };
 
   function stopOne(file) {
     const a = active.get(file);
@@ -67,8 +102,11 @@
       a.removeAttribute("src");
       a.load();
     }
-    const b = btnFor(file);
-    if (b) b.classList.remove("playing");
+    const b = btnMap.get(file);
+    if (b) {
+      b.classList.remove("playing");
+      b.style.removeProperty("--p");
+    }
   }
 
   function stopAll() { [...active.keys()].forEach(stopOne); }
@@ -79,29 +117,41 @@
     if (!settings.overlap) stopAll();
     const a = new Audio(encodeURI(clip.file));
     a.volume = settings.volume;
+    a.loop = settings.loop;
     active.set(clip.file, a);
     btn.classList.add("playing");
     btn.classList.remove("missing");
+    btn.style.setProperty("--p", "0");
     a.addEventListener("ended", () => stopOne(clip.file));
-    a.play().catch(() => {
+    a.play().then(() => {
+      if (active.get(clip.file) === a) recordPlay(clip.file);
+    }).catch(() => {
       if (active.get(clip.file) !== a) return; // fermata dall'utente nel frattempo
       stopOne(clip.file);
       btn.classList.add("missing");
       btn.title = "File audio non trovato: " + clip.file;
     });
+    startTick();
   }
 
   // ---------- Elenco clip ----------
   function render() {
     const q = norm(search.value.trim());
-    const list = clips.filter((c) =>
-      (!activeTipo || c.cat === activeTipo) &&
+    let list = clips.filter((c) =>
+      (!activeTipo || isView(activeTipo) || c.cat === activeTipo) &&
       (!showFav || favs.has(c.file)) &&
       (!q || norm(c.titolo).includes(q) || norm(c.label).includes(q) ||
              norm(c.cat).includes(q) || norm(c.tipo).includes(q))
     );
+    if (activeTipo === VIEW_RECENT) {
+      list = list.filter((c) => usage[c.file]).sort((a, b) => usage[b.file].t - usage[a.file].t).slice(0, VIEW_MAX);
+    } else if (activeTipo === VIEW_TOP) {
+      list = list.filter((c) => usage[c.file])
+        .sort((a, b) => usage[b.file].n - usage[a.file].n || usage[b.file].t - usage[a.file].t).slice(0, VIEW_MAX);
+    }
 
     grid.textContent = "";
+    btnMap.clear();
     const frag = document.createDocumentFragment();
     for (const clip of list) {
       const wrap = document.createElement("div");
@@ -114,12 +164,22 @@
       const t = document.createElement("span");
       t.className = "title";
       t.textContent = clip.titolo;
+      const meta = document.createElement("span");
+      meta.className = "meta";
       const w = document.createElement("span");
       w.className = "who";
       w.textContent = clip.label;
-      b.append(t, w);
+      meta.appendChild(w);
+      if (clip.durata) {
+        const d = document.createElement("span");
+        d.className = "dur";
+        d.textContent = fmtDur(clip.durata);
+        meta.appendChild(d);
+      }
+      b.append(t, meta);
       b.addEventListener("click", () => play(b, clip));
       if (active.has(clip.file)) b.classList.add("playing");
+      btnMap.set(clip.file, b);
 
       const sh = document.createElement("button");
       sh.type = "button";
@@ -144,9 +204,12 @@
       frag.appendChild(wrap);
     }
     grid.appendChild(frag);
-    emptyEl.textContent = showFav && !favs.size
-      ? "Nessun preferito: tocca la stella su una clip per aggiungerla."
-      : "Nessuna clip trovata.";
+    if (active.size) startTick();
+
+    let msg = "Nessuna clip trovata.";
+    if (showFav && !favs.size) msg = "Nessun preferito: tocca la stella su una clip per aggiungerla.";
+    else if (isView(activeTipo) && !Object.keys(usage).length) msg = "Ancora nessuna clip suonata: appariranno qui.";
+    emptyEl.textContent = msg;
     emptyEl.hidden = list.length > 0;
     countEl.textContent = clips.length;
   }
@@ -286,6 +349,8 @@
     chipsBox.appendChild(favChip);
     updateFavChip();
 
+    mk("Recenti", VIEW_RECENT);
+    mk("Più usate", VIEW_TOP);
     mk("Tutti", "");
     top.forEach((t) => mk(`${t} (${counts.get(t)})`, t));
 
@@ -306,7 +371,7 @@
       if (sel) sel.value = rest.includes(value) ? value : "";
       render();
     }
-    setTipo(keep && counts.has(keep) ? keep : "");
+    setTipo(keep && (counts.has(keep) || isView(keep)) ? keep : "");
   }
 
   // ---------- Aggiornamenti ----------
@@ -363,9 +428,11 @@
   const setVolumeOut = document.getElementById("set-volume-out");
   const setVolumeNote = document.getElementById("set-volume-note");
   const setOverlap = document.getElementById("set-overlap");
+  const setLoop = document.getElementById("set-loop");
   const setVari = document.getElementById("set-vari");
   const setFormat = document.getElementById("set-format");
   const setClearFav = document.getElementById("set-clear-fav");
+  const setClearUse = document.getElementById("set-clear-use");
   const setUpdate = document.getElementById("set-update");
   const setUpdateStatus = document.getElementById("set-update-status");
 
@@ -377,6 +444,7 @@
     setVolume.value = String(Math.round(settings.volume * 100));
     setVolumeOut.textContent = Math.round(settings.volume * 100) + "%";
     setOverlap.checked = settings.overlap;
+    setLoop.checked = settings.loop;
     setVari.value = String(settings.minClips);
     setFormat.value = settings.shareFormat;
     setUpdate.textContent = newVersion ? "Aggiorna ora" : "Controlla aggiornamenti";
@@ -394,6 +462,11 @@
     saveSettings();
   });
   setOverlap.addEventListener("change", () => { settings.overlap = setOverlap.checked; saveSettings(); });
+  setLoop.addEventListener("change", () => {
+    settings.loop = setLoop.checked;
+    active.forEach((a) => { a.loop = settings.loop; });
+    saveSettings();
+  });
   setFormat.addEventListener("change", () => { settings.shareFormat = setFormat.value; saveSettings(); });
   setVari.addEventListener("change", () => {
     settings.minClips = Number(setVari.value);
@@ -408,6 +481,12 @@
     updateFavChip();
     render();
   });
+  setClearUse.addEventListener("click", () => {
+    if (!Object.keys(usage).length || !window.confirm("Cancellare la cronologia di Recenti e Più usate?")) return;
+    usage = {};
+    saveUsage();
+    render();
+  });
   setUpdate.addEventListener("click", async () => {
     if (newVersion) { applyUpdate(); return; }
     setUpdateStatus.textContent = "Controllo…";
@@ -415,6 +494,18 @@
     if (r.state === "new") { syncSettingsUI(); }
     else if (r.state === "ok") { setUpdateStatus.textContent = "Sei aggiornato."; }
     else { setUpdateStatus.textContent = "Impossibile controllare: sei offline?"; }
+  });
+
+  // ---------- Torna su ----------
+  let scrollQueued = false;
+  window.addEventListener("scroll", () => {
+    if (scrollQueued) return;
+    scrollQueued = true;
+    requestAnimationFrame(() => { scrollQueued = false; toTop.hidden = window.scrollY < 700; });
+  }, { passive: true });
+  toTop.addEventListener("click", () => {
+    const calm = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    window.scrollTo({ top: 0, behavior: calm ? "auto" : "smooth" });
   });
 
   // ---------- Avvio ----------
@@ -434,7 +525,11 @@
         .map(([k, v]) => [norm(k.trim()), String(v)]));
       clips = data
         .filter((e) => e && e.file && e.titolo)
-        .map((e) => ({ titolo: e.titolo, tipo: e.tipo || "vari", file: e.file, ogg: e.ogg || "" }));
+        .map((e) => ({
+          titolo: e.titolo, tipo: e.tipo || "vari", file: e.file, ogg: e.ogg || "",
+          durata: typeof e.durata === "number" && e.durata > 0 ? e.durata : 0,
+        }));
+      clips.forEach((c) => clipByFile.set(c.file, c));
       assignCategories();
       buildChips();
       highlightShared();

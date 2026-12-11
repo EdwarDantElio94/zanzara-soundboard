@@ -4,2470 +4,2823 @@
     "tipo": "Capezzone",
     "titolo": "Numero uno, secondo, terzo",
     "file": "audio/123.mp3",
-    "ogg": "ogg/123.ogg"
+    "ogg": "ogg/123.ogg",
+    "durata": 4.9
   },
   {
     "id": "1JcDeiToj8y4pg8IWzXFuL115XOyC40K4",
     "tipo": "Gabanelli",
     "titolo": "90 gradi",
     "file": "audio/90_gradi_gabanelli.mp3",
-    "ogg": "ogg/90_gradi_gabanelli.ogg"
+    "ogg": "ogg/90_gradi_gabanelli.ogg",
+    "durata": 4.7
   },
   {
     "id": "1-mTMYjsU_41cIHBXIlkTBDE2JfClar0g",
     "tipo": "Porro",
     "titolo": "a destra!",
     "file": "audio/a_destra.mp3",
-    "ogg": "ogg/a_destra.ogg"
+    "ogg": "ogg/a_destra.ogg",
+    "durata": 0.8
   },
   {
     "id": "1h9Lat4eZ-gTcqL8DU1uEwqx-iT2npRP4",
     "tipo": "Giuseppe Ricci",
     "titolo": "aaa Parè!",
     "file": "audio/aaa_pare.mp3",
-    "ogg": "ogg/aaa_pare.ogg"
+    "ogg": "ogg/aaa_pare.ogg",
+    "durata": 1.4
   },
   {
     "id": "1Deqm7rB12tyQBR8RdS4BpOlGSOqy7HxK",
     "tipo": "Pino Scotto Parenzo",
     "titolo": "acqua del cesso e...",
     "file": "audio/acqua_cesso.mp3",
-    "ogg": "ogg/acqua_cesso.ogg"
+    "ogg": "ogg/acqua_cesso.ogg",
+    "durata": 3.3
   },
   {
     "id": "1wQKWqOJ4wayiIk3iXMCe-Ua8ZR3STnQ8",
     "tipo": "Spatalino",
     "titolo": "Africa, Africa",
     "file": "audio/africa_africa.mp3",
-    "ogg": "ogg/africa_africa.ogg"
+    "ogg": "ogg/africa_africa.ogg",
+    "durata": 2.5
   },
   {
     "id": "1IJXjLGRFry2np-1kFhMLJAzPZdmOhIAf",
     "tipo": "Milei",
     "titolo": "afuera",
     "file": "audio/afuera.mp3",
-    "ogg": "ogg/afuera.ogg"
+    "ogg": "ogg/afuera.ogg",
+    "durata": 1.4
   },
   {
     "id": "1qeaANm3poRf-hgrkAkbixoJH8PiMarDW",
     "tipo": "Carmela",
     "titolo": "ahah",
     "file": "audio/ahah.mp3",
-    "ogg": "ogg/ahah.ogg"
+    "ogg": "ogg/ahah.ogg",
+    "durata": 0.7
   },
   {
     "id": "1z6rt1w_sx6UpslImJXDsO8Tl-6FbvaZ-",
     "tipo": "Spatalino",
     "titolo": "ah ah ah ah",
     "file": "audio/ahahahah.mp3",
-    "ogg": "ogg/ahahahah.ogg"
+    "ogg": "ogg/ahahahah.ogg",
+    "durata": 2.3
   },
   {
     "id": "1nMIjJ0q56VJaUdx4q-w0jcaCXrnBOTGS",
     "tipo": "Giuseppe Ricci",
     "titolo": "alleccare",
     "file": "audio/alleccare.mp3",
-    "ogg": "ogg/alleccare.ogg"
+    "ogg": "ogg/alleccare.ogg",
+    "durata": 3.3
   },
   {
     "id": "1rCZ02ME1UfPb8lhtS0r_HvAfTAs1q4b9",
     "tipo": "vari",
     "titolo": "Alzabandiera",
     "file": "audio/alzabandiera.mp3",
-    "ogg": "ogg/alzabandiera.ogg"
+    "ogg": "ogg/alzabandiera.ogg",
+    "durata": 6.2
   },
   {
     "id": "1-vYH8BihUQ5RujOGAiSMrNvQj-H1KKwv",
     "tipo": "Pino Scotto",
     "titolo": "alzati e muori",
     "file": "audio/alzati_muori.mp3",
-    "ogg": "ogg/alzati_muori.ogg"
+    "ogg": "ogg/alzati_muori.ogg",
+    "durata": 6.3
   },
   {
     "id": "15J52KRUzsVhdkRP0CBVBjTPeWit9AiMX",
     "tipo": "vari ambasciata russa",
     "titolo": "può richiamare domani mattina",
     "file": "audio/ambasciata_russa.mp3",
-    "ogg": "ogg/ambasciata_russa.ogg"
+    "ogg": "ogg/ambasciata_russa.ogg",
+    "durata": 4.0
   },
   {
     "id": "1P5lEyuQZRPY2X1QpE3xPT92qVbGMLWyj",
     "tipo": "Cruciani",
     "titolo": "amici miei",
     "file": "audio/amici miei.mp3",
-    "ogg": "ogg/amici miei.ogg"
+    "ogg": "ogg/amici miei.ogg",
+    "durata": 2.6
   },
   {
     "id": "1QYD0jy3msiDqjKJTX3M-yC8BNW5hSQr_",
     "tipo": "Salvini",
     "titolo": "amico mio",
     "file": "audio/amico_mio.mp3",
-    "ogg": "ogg/amico_mio.ogg"
+    "ogg": "ogg/amico_mio.ogg",
+    "durata": 1.1
   },
   {
     "id": "18AerLfnBYjdCOvuqzZYNJMXmd9o_QLVe",
     "tipo": "Gasparri",
     "titolo": "ancora c'è La Zanzara",
     "file": "audio/ancora_la_zanzara.mp3",
-    "ogg": "ogg/ancora_la_zanzara.ogg"
+    "ogg": "ogg/ancora_la_zanzara.ogg",
+    "durata": 10.4
   },
   {
     "id": "1ZFiLT4HJnoFWFcoXItmTQIH5iumSQGmr",
     "tipo": "Anna da Roma",
     "titolo": "finalmente una gioia",
     "file": "audio/anna_gode.mp3",
-    "ogg": "ogg/anna_gode.ogg"
+    "ogg": "ogg/anna_gode.ogg",
+    "durata": 4.2
   },
   {
     "id": "1bm3zp4CKfgzW-bYKomwam2tzz-MqWetG",
     "tipo": "vari",
     "titolo": "Medjugori",
     "file": "audio/apparizioni.mp3",
-    "ogg": "ogg/apparizioni.ogg"
+    "ogg": "ogg/apparizioni.ogg",
+    "durata": 9.7
   },
   {
     "id": "1CpTQ46Spg5ayz9MsEUgKEU8xq5g5ms6X",
     "tipo": "Tamburini",
     "titolo": "con assoluta determinazione",
     "file": "audio/assoluta_determinazione.mp3",
-    "ogg": "ogg/assoluta_determinazione.ogg"
+    "ogg": "ogg/assoluta_determinazione.ogg",
+    "durata": 3.1
   },
   {
     "id": "1KJzEAQpu9MObozkhw61Uq_SupMtxKUBb",
     "tipo": "Boldrini",
     "titolo": "assolutamente imbarazzante",
     "file": "audio/assolutamente_imbarazzante.mp3",
-    "ogg": "ogg/assolutamente_imbarazzante.ogg"
+    "ogg": "ogg/assolutamente_imbarazzante.ogg",
+    "durata": 1.8
   },
   {
     "id": "1UEM5XeQyiSEW59n1tMsi-BT9XXQjYus6",
     "tipo": "Filippo Champagne",
     "titolo": "attention please",
     "file": "audio/attention_please.mp3",
-    "ogg": "ogg/attention_please.ogg"
+    "ogg": "ogg/attention_please.ogg",
+    "durata": 1.4
   },
   {
     "id": "1V-Qx6hHbIse8ekxrsa-4y9PiA-Hhp_3b",
     "tipo": "Giuseppe Barbuto",
     "titolo": "Azzurra Noemi Barbuto chiama Giuseppe",
     "file": "audio/Azzurra_Giuseppe.mp3",
-    "ogg": "ogg/Azzurra_Giuseppe.ogg"
+    "ogg": "ogg/Azzurra_Giuseppe.ogg",
+    "durata": 1.0
   },
   {
     "id": "1vftG595WOxwwTZS2IeSRpZKPXZBo0-ND",
     "tipo": "Elenoire Ferruzzi",
     "titolo": "basta",
     "file": "audio/baaasta.mp3",
-    "ogg": "ogg/baaasta.ogg"
+    "ogg": "ogg/baaasta.ogg",
+    "durata": 1.5
   },
   {
     "id": "1xpfQJ8i7csu7NwfhKxe1TcMNP3W6GWk8",
     "tipo": "Spatalino",
     "titolo": "un bacetto",
     "file": "audio/bacetto.mp3",
-    "ogg": "ogg/bacetto.ogg"
+    "ogg": "ogg/bacetto.ogg",
+    "durata": 4.1
   },
   {
     "id": "12DLa53H7-gjhHIwjs-EpBrpdxZbqlxu9",
     "tipo": "Bambalau",
     "titolo": "Bambalau",
     "file": "audio/Bambalau.mp3",
-    "ogg": "ogg/Bambalau.ogg"
+    "ogg": "ogg/Bambalau.ogg",
+    "durata": 1.0
   },
   {
     "id": "15Kn25ue_hAP2imT7oV03WnuiGZ0WLXuW",
     "tipo": "Parenzo",
     "titolo": "bam bam bam",
     "file": "audio/bambambam.mp3",
-    "ogg": "ogg/bambambam.ogg"
+    "ogg": "ogg/bambambam.ogg",
+    "durata": 1.2
   },
   {
     "id": "1z1JsAUbdg7Hm52LU1CHdcF-vc8Q8Cs2E",
     "tipo": "Parenzo",
     "titolo": "bam bam bam intonato",
     "file": "audio/bambambam_intonato.mp3",
-    "ogg": "ogg/bambambam_intonato.ogg"
+    "ogg": "ogg/bambambam_intonato.ogg",
+    "durata": 1.3
   },
   {
     "id": "1iXexjBmnUEE7bWcO4z8eTpaxwwPr8BRV",
     "tipo": "Bandecchi",
     "titolo": "nuovo imam?",
     "file": "audio/bandecchi_imam.mp3",
-    "ogg": "ogg/bandecchi_imam.ogg"
+    "ogg": "ogg/bandecchi_imam.ogg",
+    "durata": 6.0
   },
   {
     "id": "1WKTVIthLKiOdGqszn9pA9FaUHpKHwx-h",
     "tipo": "Cruciani Barbuto",
     "titolo": "Azzurra Noemi Barbuto chiama il conduttore?",
     "file": "audio/barbuto_cruciani.mp3",
-    "ogg": "ogg/barbuto_cruciani.ogg"
+    "ogg": "ogg/barbuto_cruciani.ogg",
+    "durata": 1.6
   },
   {
     "id": "1rGfFSLZ0Cjkk-q2F0dMlSRXlF_nKdKpg",
     "tipo": "Barisoni Ester",
     "titolo": "Barisoni",
     "file": "audio/Barisoni.mp3",
-    "ogg": "ogg/Barisoni.ogg"
+    "ogg": "ogg/Barisoni.ogg",
+    "durata": 0.9
   },
   {
     "id": "1XG0oLg6J3PVKWq66Tw3hB294ZWOf-vK4",
     "tipo": "Barisoni",
     "titolo": "Barisoni gay",
     "file": "audio/Barisoni_gay.mp3",
-    "ogg": "ogg/Barisoni_gay.ogg"
+    "ogg": "ogg/Barisoni_gay.ogg",
+    "durata": 1.1
   },
   {
     "id": "1g37aMqnxpyKPsLNMaGXARliRYh7Wedab",
     "tipo": "Petrella",
     "titolo": "Basta!",
     "file": "audio/basta.mp3",
-    "ogg": "ogg/basta.ogg"
+    "ogg": "ogg/basta.ogg",
+    "durata": 1.0
   },
   {
     "id": "1Ue_Zt4T33sMAaeni_cE5ejAYvs8Wvsdd",
     "tipo": "varie",
     "titolo": "bastaaa (pavoni)",
     "file": "audio/bastaaa.mp3",
-    "ogg": "ogg/bastaaa.ogg"
+    "ogg": "ogg/bastaaa.ogg",
+    "durata": 3.3
   },
   {
     "id": "171sGs8kXR5F2KO1cZmgqmb_EHI2vM8YP",
     "tipo": "Petrella",
     "titolo": "Bastardi",
     "file": "audio/bastardi.mp3",
-    "ogg": "ogg/bastardi.ogg"
+    "ogg": "ogg/bastardi.ogg",
+    "durata": 1.2
   },
   {
     "id": "1q_p9f4dZVgKUGlDO_ANlXSjv4V4Ahb5v",
     "tipo": "varie Montaruli",
     "titolo": "bau bau",
     "file": "audio/baubau.mp3",
-    "ogg": "ogg/baubau.ogg"
+    "ogg": "ogg/baubau.ogg",
+    "durata": 0.9
   },
   {
     "id": "1W3eflrK4EdrWRsOPW_dFyy-hD7OSmBRr",
     "tipo": "Cruciani",
     "titolo": "beee",
     "file": "audio/beee.mp3",
-    "ogg": "ogg/beee.ogg"
+    "ogg": "ogg/beee.ogg",
+    "durata": 1.4
   },
   {
     "id": "1fStDLoyO2fg1QmvptG4qp76-t2F9WNQB",
     "tipo": "varie",
     "titolo": "bel messaggio",
     "file": "audio/bel_messaggio.mp3",
-    "ogg": "ogg/bel_messaggio.ogg"
+    "ogg": "ogg/bel_messaggio.ogg",
+    "durata": 1.0
   },
   {
     "id": "1NyhAg9b4uIRpG1I4DuyhLWrpAyUgUDeC",
     "tipo": "varie",
     "titolo": "bell'esempio che dai",
     "file": "audio/bellesempio.mp3",
-    "ogg": "ogg/bellesempio.ogg"
+    "ogg": "ogg/bellesempio.ogg",
+    "durata": 2.4
   },
   {
     "id": "1sG6yeoRIglRHJvqzq8gKKGfj7DEUiyoF",
     "tipo": "Lotito",
     "titolo": "hai trovato 'sti benefattori",
     "file": "audio/benefattori.mp3",
-    "ogg": "ogg/benefattori.ogg"
+    "ogg": "ogg/benefattori.ogg",
+    "durata": 1.4
   },
   {
     "id": "1GW0vbrczYDXe7GMoJ8UAVhVq5HMaOfYo",
     "tipo": "Richard Benson",
     "titolo": "Richard Benson e la telefonata",
     "file": "audio/Benson_telefonata.mp3",
-    "ogg": "ogg/Benson_telefonata.ogg"
+    "ogg": "ogg/Benson_telefonata.ogg",
+    "durata": 9.5
   },
   {
     "id": "1z-LqlTf9GBDV3TpEALa41l9aesnf8JF7",
     "tipo": "Vanoli",
     "titolo": "un bel bicchiere di urina",
     "file": "audio/bicchiere_urina.mp3",
-    "ogg": "ogg/bicchiere_urina.ogg"
+    "ogg": "ogg/bicchiere_urina.ogg",
+    "durata": 1.7
   },
   {
     "id": "1AhbnCHL7JpxZ6FZFK0j21xw5IEzcLlOV",
     "tipo": "Parenzo",
     "titolo": "boldrino Parenzo",
     "file": "audio/boldrino.mp3",
-    "ogg": "ogg/boldrino.ogg"
+    "ogg": "ogg/boldrino.ogg",
+    "durata": 1.5
   },
   {
     "id": "16pJvq6I-8QBuswOm2RKCpWy-Tl5AoH-f",
     "tipo": "Parenzo",
     "titolo": "Il bottone rosso",
     "file": "audio/bottone_rosso.mp3",
-    "ogg": "ogg/bottone_rosso.ogg"
+    "ogg": "ogg/bottone_rosso.ogg",
+    "durata": 4.3
   },
   {
     "id": "1zqVA-NNIEutiNnziOI6PQEIMqvOzkc-D",
     "tipo": "Parenzo Feltri",
     "titolo": "Feltri approved",
     "file": "audio/bravissimo.mp3",
-    "ogg": "ogg/bravissimo.ogg"
+    "ogg": "ogg/bravissimo.ogg",
+    "durata": 10.0
   },
   {
     "id": "1leQDGRLQqAF4ThvQpz6p4lGHhFIvtSl2",
     "tipo": "Giuseppe Ricci",
     "titolo": "bravo",
     "file": "audio/bravo.mp3",
-    "ogg": "ogg/bravo.ogg"
+    "ogg": "ogg/bravo.ogg",
+    "durata": 0.8
   },
   {
     "id": "1fEqHmjubdR6ZNgHabQpL2F-Ag2M_5gTS",
     "tipo": "Cruciani",
     "titolo": "bravo, complimenti",
     "file": "audio/bravo_complimenti.mp3",
-    "ogg": "ogg/bravo_complimenti.ogg"
+    "ogg": "ogg/bravo_complimenti.ogg",
+    "durata": 1.6
   },
   {
     "id": "1oSUNlZSNGtCh8EfKxsCeiOOlybYj48yn",
     "tipo": "canzone",
     "titolo": "breaking news",
     "file": "audio/breaking_news.mp3",
-    "ogg": "ogg/breaking_news.ogg"
+    "ogg": "ogg/breaking_news.ogg",
+    "durata": 5.0
   },
   {
     "id": "10LGYx7ZBP6Xq-C8fkEKBJZd0hHSGLN6p",
     "tipo": "Salvini",
     "titolo": "Che squadra siamo bro!",
     "file": "audio/bro.mp3",
-    "ogg": "ogg/bro.ogg"
+    "ogg": "ogg/bro.ogg",
+    "durata": 2.3
   },
   {
     "id": "1_HA1LUjghaEacOtxP2uzVmTyUIcsJH7f",
     "tipo": "canzone",
     "titolo": "jingle LA7",
     "file": "audio/Bumper_La7.mp3",
-    "ogg": "ogg/Bumper_La7.ogg"
+    "ogg": "ogg/Bumper_La7.ogg",
+    "durata": 5.4
   },
   {
     "id": "1e-AoyGEx4_0gywJN465vGwW4BxkaOqg4",
     "tipo": "varie Cruciani",
     "titolo": "eri un buon Brunello",
     "file": "audio/buon_brunello.mp3",
-    "ogg": "ogg/buon_brunello.ogg"
+    "ogg": "ogg/buon_brunello.ogg",
+    "durata": 2.8
   },
   {
     "id": "1LAmUBBZbnGmMWkyROiTdptvckOpe8mx7",
     "tipo": "Annarita Briganti",
     "titolo": "buonasera a tutt",
     "file": "audio/Buonasera a tutt.mp3",
-    "ogg": "ogg/Buonasera a tutt.ogg"
+    "ogg": "ogg/Buonasera a tutt.ogg",
+    "durata": 1.5
   },
   {
     "id": "1kTF_yxtrvploO_VxcI5fj1ERXOc4fDQR",
     "tipo": "Salvini",
     "titolo": "Buongiorno! Buonasera!",
     "file": "audio/buongiornobuonasera.mp3",
-    "ogg": "ogg/buongiornobuonasera.ogg"
+    "ogg": "ogg/buongiornobuonasera.ogg",
+    "durata": 3.4
   },
   {
     "id": "1mvcPZ5evOBI8u720RejtPtPgBuiHFeog",
     "tipo": "Calenda",
     "titolo": "ma vaffanculo",
     "file": "audio/calenda_vaffa.mp3",
-    "ogg": "ogg/calenda_vaffa.ogg"
+    "ogg": "ogg/calenda_vaffa.ogg",
+    "durata": 1.3
   },
   {
     "id": "1YDy4pjpZhI_tVT2k6ShXu0cpug-kWNDh",
     "tipo": "Demone Scimmia",
     "titolo": "Meglio camionista o Gottardo?",
     "file": "audio/camionista_gottardo.mp3",
-    "ogg": "ogg/camionista_gottardo.ogg"
+    "ogg": "ogg/camionista_gottardo.ogg",
+    "durata": 4.1
   },
   {
     "id": "1yLPrun2hqBnwGLO5SlVzjySePYwNRMcs",
     "tipo": "Spatalino",
     "titolo": "Cash cash cash",
     "file": "audio/cashcashcash.mp3",
-    "ogg": "ogg/cashcashcash.ogg"
+    "ogg": "ogg/cashcashcash.ogg",
+    "durata": 2.8
   },
   {
     "id": "1ztA2yAjPjgXrq8tcwuC04uDvdq-sQIas",
     "tipo": "Lacerenza",
     "titolo": "vai cavallo!",
     "file": "audio/Cavallo lacerenza.mp3",
-    "ogg": "ogg/Cavallo lacerenza.ogg"
+    "ogg": "ogg/Cavallo lacerenza.ogg",
+    "durata": 2.9
   },
   {
     "id": "1Qp3jO21GmYPi4ZnPGDwqb486CdCSoyYn",
     "tipo": "vari",
     "titolo": "Certo",
     "file": "audio/certo.mp3",
-    "ogg": "ogg/certo.ogg"
+    "ogg": "ogg/certo.ogg",
+    "durata": 0.5
   },
   {
     "id": "1wayPsqR7nuLTGe7V9R_oq0U7glG2Gd67",
     "tipo": "Richard Benson",
     "titolo": "Aò, c'ha pure ragione questo",
     "file": "audio/cha_pure_ragione.mp3",
-    "ogg": "ogg/cha_pure_ragione.ogg"
+    "ogg": "ogg/cha_pure_ragione.ogg",
+    "durata": 4.1
   },
   {
     "id": "19XdU8j6wOpl_09orSi2JYcqSpvLjPkna",
     "tipo": "Parenzo",
     "titolo": "ma che contributo è?",
     "file": "audio/che_contributo.mp3",
-    "ogg": "ogg/che_contributo.ogg"
+    "ogg": "ogg/che_contributo.ogg",
+    "durata": 1.3
   },
   {
     "id": "1eKznfbK6gOwoRa76V6__ErJbTyNWBbD_",
     "tipo": "Del Debbio",
     "titolo": "che guardi, che cazzo guardi",
     "file": "audio/che_guardi.mp3",
-    "ogg": "ogg/che_guardi.ogg"
+    "ogg": "ogg/che_guardi.ogg",
+    "durata": 4.6
   },
   {
     "id": "1rDhxwSq6uW8fCobr2xNG8NM9gQQI-YND",
     "tipo": "vari",
     "titolo": "Che palle questo",
     "file": "audio/chepalle.mp3",
-    "ogg": "ogg/chepalle.ogg"
+    "ogg": "ogg/chepalle.ogg",
+    "durata": 1.5
   },
   {
     "id": "11LdJWPCK-njq3soFHuUag7kSUIXnV8TV",
     "tipo": "Richard Benson",
     "titolo": "chi caccia i soldi",
     "file": "audio/chi_caccia_i_soldi.mp3",
-    "ogg": "ogg/chi_caccia_i_soldi.ogg"
+    "ogg": "ogg/chi_caccia_i_soldi.ogg",
+    "durata": 6.1
   },
   {
     "id": "1K_sFCQO6ZNdnj4eoxK1d96-MavZa_0y1",
     "tipo": "Elenoire Ferruzzi Anna da Roma",
     "titolo": "ma tu chi cazzo sei",
     "file": "audio/chi_cazzo_sei.mp3",
-    "ogg": "ogg/chi_cazzo_sei.ogg"
+    "ogg": "ogg/chi_cazzo_sei.ogg",
+    "durata": 2.6
   },
   {
     "id": "1S-A-CqI2ok3pMiO3NYsXst2UosLSfIGm",
     "tipo": "Tamburini",
     "titolo": "chiamate il medico!",
     "file": "audio/chiamate_il_medico.mp3",
-    "ogg": "ogg/chiamate_il_medico.ogg"
+    "ogg": "ogg/chiamate_il_medico.ogg",
+    "durata": 1.7
   },
   {
     "id": "1-9tfVL8uRMG7fTYhR7HCT2KlONpxNTaK",
     "tipo": "Parenzo Vannacci",
     "titolo": "chiedilo a Vannacci",
     "file": "audio/chiedilo_a_vannacci.mp3",
-    "ogg": "ogg/chiedilo_a_vannacci.ogg"
+    "ogg": "ogg/chiedilo_a_vannacci.ogg",
+    "durata": 1.2
   },
   {
     "id": "1Bs9Bd_La1T6aFtNX4qQQASLUXc41gn-d",
     "tipo": "Spatalino",
     "titolo": "chi è 'sta ggente",
     "file": "audio/chiestagente.mp3",
-    "ogg": "ogg/chiestagente.ogg"
+    "ogg": "ogg/chiestagente.ogg",
+    "durata": 2.3
   },
   {
     "id": "1XvnO-ZLmhZmavxOJaY9o_XcEBzQQo6vC",
     "tipo": "Giuseppe Ricci",
     "titolo": "la radio ve la faccio chiudere io",
     "file": "audio/chiudere_radio.mp3",
-    "ogg": "ogg/chiudere_radio.ogg"
+    "ogg": "ogg/chiudere_radio.ogg",
+    "durata": 3.9
   },
   {
     "id": "16WhlL05KbGMEzqlATRbdnG5ueTSaB6UQ",
     "tipo": "Spatalino",
     "titolo": "chiudi!",
     "file": "audio/chiudi_corto.mp3",
-    "ogg": "ogg/chiudi_corto.ogg"
+    "ogg": "ogg/chiudi_corto.ogg",
+    "durata": 0.9
   },
   {
     "id": "1v-6jaGSJPWY9RbyNv0piUcba7Ut_FjzF",
     "tipo": "Spatalino",
     "titolo": "chiudi!",
     "file": "audio/chiudi_lungo.mp3",
-    "ogg": "ogg/chiudi_lungo.ogg"
+    "ogg": "ogg/chiudi_lungo.ogg",
+    "durata": 3.6
   },
   {
     "id": "158y-Kh3IBYzpuxO38_HAu0XElq-XghTb",
     "tipo": "Spatalino",
     "titolo": "chiudilo!",
     "file": "audio/chiudilo.mp3",
-    "ogg": "ogg/chiudilo.ogg"
+    "ogg": "ogg/chiudilo.ogg",
+    "durata": 0.6
   },
   {
     "id": "16ZZFc-qWVtUIczCTIAtHbtHGzsOCIKZ9",
     "tipo": "Parenzo",
     "titolo": "ciaka ciaka bum bum",
     "file": "audio/ciaka_bum.mp3",
-    "ogg": "ogg/ciaka_bum.ogg"
+    "ogg": "ogg/ciaka_bum.ogg",
+    "durata": 2.0
   },
   {
     "id": "1yOMP9S2GR-yFa2DULTtLjGX_0jrWBfQ9",
     "tipo": "Spatalino Parenzo",
     "titolo": "ciao Topo gigio",
     "file": "audio/ciao Topo Gigio.mp3",
-    "ogg": "ogg/ciao Topo Gigio.ogg"
+    "ogg": "ogg/ciao Topo Gigio.ogg",
+    "durata": 1.5
   },
   {
     "id": "1O-C5JA87JTgq8oVGwZTJ2xkietRZn1-V",
     "tipo": "Capezzone",
     "titolo": "ciao ciao ciao",
     "file": "audio/ciao_ciao_ciao.mp3",
-    "ogg": "ogg/ciao_ciao_ciao.ogg"
+    "ogg": "ogg/ciao_ciao_ciao.ogg",
+    "durata": 1.8
   },
   {
     "id": "1tg1s9lNPkVpe6mcmV4_Rs3zTgZiuLWHs",
     "tipo": "Wanna Marchi",
     "titolo": "Ciao ciao",
     "file": "audio/ciaociao.mp3",
-    "ogg": "ogg/ciaociao.ogg"
+    "ogg": "ogg/ciaociao.ogg",
+    "durata": 1.1
   },
   {
     "id": "1BS4naR4BjQbH-KlvxUFbXu-NwV45iaqe",
     "tipo": "Pier Gianni Prosperini",
     "titolo": "ciapa la barca",
     "file": "audio/ciapa_la_barca.mp3",
-    "ogg": "ogg/ciapa_la_barca.ogg"
+    "ogg": "ogg/ciapa_la_barca.ogg",
+    "durata": 3.0
   },
   {
     "id": "1oZMF106UkMGI2MWlLMcTxpUksp1nRj9Z",
     "tipo": "Spatalino",
     "titolo": "cibo no buono",
     "file": "audio/Cibo_no_buono.mp3",
-    "ogg": "ogg/Cibo_no_buono.ogg"
+    "ogg": "ogg/Cibo_no_buono.ogg",
+    "durata": 4.2
   },
   {
     "id": "1nTTMPYfdCTGUEm3uWG27Nty1dPQ0noet",
     "tipo": "Parenzo Balivo",
     "titolo": "capito il circonciso?",
     "file": "audio/circonciso.mp3",
-    "ogg": "ogg/circonciso.ogg"
+    "ogg": "ogg/circonciso.ogg",
+    "durata": 1.8
   },
   {
     "id": "1qYNFgsD1z1qHfX3FQH9EQeC-OILOghMq",
     "tipo": "Giuseppe Ricci",
     "titolo": "finiscila coglione",
     "file": "audio/coglione.mp3",
-    "ogg": "ogg/coglione.ogg"
+    "ogg": "ogg/coglione.ogg",
+    "durata": 3.6
   },
   {
     "id": "1ixBi3Cf0U8HBsCzzI0jFTVBqSY--ZNwS",
     "tipo": "Richard Benson",
     "titolo": "possiamo cominciare la trasmissione",
     "file": "audio/cominciare_la_trasmissione.mp3",
-    "ogg": "ogg/cominciare_la_trasmissione.ogg"
+    "ogg": "ogg/cominciare_la_trasmissione.ogg",
+    "durata": 3.8
   },
   {
     "id": "1Sqq_ndbnnfH6IcTTSEFxPyiwAuyLLzI0",
     "tipo": "Donato da Varese",
     "titolo": "Cosa? (2)",
     "file": "audio/cosa (1).mp3",
-    "ogg": "ogg/cosa (1).ogg"
+    "ogg": "ogg/cosa (1).ogg",
+    "durata": 0.8
   },
   {
     "id": "1Wcekzw4UMltvtjQos6fxo2Awl8GT3Mto",
     "tipo": "Donato da Varese",
     "titolo": "Cosa?",
     "file": "audio/cosa.mp3",
-    "ogg": "ogg/cosa.ogg"
+    "ogg": "ogg/cosa.ogg",
+    "durata": 0.7
   },
   {
     "id": "1H7EviP7xI7FXSUWBHUBjxrpLho2mQZQp",
     "tipo": "De Luca",
     "titolo": "cose ridicole",
     "file": "audio/cose_ridicole.mp3",
-    "ogg": "ogg/cose_ridicole.ogg"
+    "ogg": "ogg/cose_ridicole.ogg",
+    "durata": 1.2
   },
   {
     "id": "1sSDNgsQ03Cq4xU08MuMSTB7QJPhmR6d_",
     "tipo": "Michela Morellato",
     "titolo": "Covid it's over",
     "file": "audio/coviditsover.mp3",
-    "ogg": "ogg/coviditsover.ogg"
+    "ogg": "ogg/coviditsover.ogg",
+    "durata": 1.5
   },
   {
     "id": "1p7rm0l4_boZ291WdUNx3TRDxkozbPIoZ",
     "tipo": "Cruciani",
     "titolo": "Cruci",
     "file": "audio/cruci.mp3",
-    "ogg": "ogg/cruci.ogg"
+    "ogg": "ogg/cruci.ogg",
+    "durata": 0.6
   },
   {
     "id": "1Z402AA0YgnIQh-RqSoZt30vTldodFhnH",
     "tipo": "Mieli Cruciani",
     "titolo": "Cruciani è un genio",
     "file": "audio/cruciani_genio.mp3",
-    "ogg": "ogg/cruciani_genio.ogg"
+    "ogg": "ogg/cruciani_genio.ogg",
+    "durata": 2.4
   },
   {
     "id": "1BmMBNJr8IHYpaoWgHP7Z1HTh5vhGV8xx",
     "tipo": "Giuseppe Ricci Cruciani",
     "titolo": "Cruciani non si lava",
     "file": "audio/Cruciani_non_si_lava.mp3",
-    "ogg": "ogg/Cruciani_non_si_lava.ogg"
+    "ogg": "ogg/Cruciani_non_si_lava.ogg",
+    "durata": 10.2
   },
   {
     "id": "1n4eAsBGgfqat900ct8YHwq15k8DSdIUn",
     "tipo": "Cruciani",
     "titolo": "Cruciani ricchione",
     "file": "audio/cruciani_ricchione.mp3",
-    "ogg": "ogg/cruciani_ricchione.ogg"
+    "ogg": "ogg/cruciani_ricchione.ogg",
+    "durata": 3.2
   },
   {
     "id": "1gcZK8bumJAwo9SWop6cAlrn1oquWcvzF",
     "tipo": "Cruciani Naf",
     "titolo": "Crucianiii",
     "file": "audio/crucianiii.mp3",
-    "ogg": "ogg/crucianiii.ogg"
+    "ogg": "ogg/crucianiii.ogg",
+    "durata": 2.4
   },
   {
     "id": "1T17ADzNnqQrHum5lva7MzSNQ4wMmIG4e",
     "tipo": "Wanna Marchi",
     "titolo": "d'accordo?",
     "file": "audio/daccordo.mp3",
-    "ogg": "ogg/daccordo.ogg"
+    "ogg": "ogg/daccordo.ogg",
+    "durata": 1.2
   },
   {
     "id": "1TxfZiJWup8DdGd5Gzrg-zmsyEv2j4YbE",
     "tipo": "Wanna Marchi",
     "titolo": "tanto andate dai maghi",
     "file": "audio/dai_maghi.mp3",
-    "ogg": "ogg/dai_maghi.ogg"
+    "ogg": "ogg/dai_maghi.ogg",
+    "durata": 6.3
   },
   {
     "id": "1XqJ5_UodKno25pYCWopvlRr0s2xywpAM",
     "tipo": "Parenzo",
     "titolo": "Danielina Santanché",
     "file": "audio/danielina_cara.mp3",
-    "ogg": "ogg/danielina_cara.ogg"
+    "ogg": "ogg/danielina_cara.ogg",
+    "durata": 2.7
   },
   {
     "id": "1qlxvD26MnzpxhMbXIQz1fyZKFzqQAjyc",
     "tipo": "Mario Giordano",
     "titolo": "Daviiid",
     "file": "audio/daviiid.mp3",
-    "ogg": "ogg/daviiid.ogg"
+    "ogg": "ogg/daviiid.ogg",
+    "durata": 3.1
   },
   {
     "id": "1Gywl1WdUTkm4gNzow7zVqMhSScE3bwzh",
     "tipo": "De Mari",
     "titolo": "tanta tanta paura",
     "file": "audio/de mari sesso anale.mp3",
-    "ogg": "ogg/de mari sesso anale.ogg"
+    "ogg": "ogg/de mari sesso anale.ogg",
+    "durata": 4.5
   },
   {
     "id": "1YlLPAjaf3iViETL40ioTMzIpCP3kQcY7",
     "tipo": "Albano",
     "titolo": "Debora!",
     "file": "audio/debora.mp3",
-    "ogg": "ogg/debora.ogg"
+    "ogg": "ogg/debora.ogg",
+    "durata": 2.6
   },
   {
     "id": "1Zja4t81KyUhgOOzUiZRKUS8gm7gi8JlY",
     "tipo": "grillino palermitano",
     "titolo": "dedica",
     "file": "audio/dedica_David.mp3",
-    "ogg": "ogg/dedica_David.ogg"
+    "ogg": "ogg/dedica_David.ogg",
+    "durata": 4.2
   },
   {
     "id": "1HLp7wD_wGTtB9Q2_US13s6f5Hw53Fpc3",
     "tipo": "Del Debbio",
     "titolo": "eh",
     "file": "audio/del debbio eh.mp3",
-    "ogg": "ogg/del debbio eh.ogg"
+    "ogg": "ogg/del debbio eh.ogg",
+    "durata": 0.5
   },
   {
     "id": "1JvYdbWUrZwh5pRBMloRx1ohb81kzfejU",
     "tipo": "Del Debbio",
     "titolo": "bubububu",
     "file": "audio/del debbio no bbubbu.mp3",
-    "ogg": "ogg/del debbio no bbubbu.ogg"
+    "ogg": "ogg/del debbio no bbubbu.ogg",
+    "durata": 2.6
   },
   {
     "id": "1WMRBa6NoyzMuwcJ2f3oZ6i3tAke39xjN",
     "tipo": "Del Debbio Porro",
     "titolo": "niente popò di meno",
     "file": "audio/Del_Debbio_Porro.mp3",
-    "ogg": "ogg/Del_Debbio_Porro.ogg"
+    "ogg": "ogg/Del_Debbio_Porro.ogg",
+    "durata": 5.3
   },
   {
     "id": "1qw_KWRS5rRVKAVxnowPBBS9opoMYYUgM",
     "tipo": "Del Debbio",
     "titolo": "ma andate a fare in culo",
     "file": "audio/del_debbio_vaffa.mp3",
-    "ogg": "ogg/del_debbio_vaffa.ogg"
+    "ogg": "ogg/del_debbio_vaffa.ogg",
+    "durata": 1.5
   },
   {
     "id": "1wlhUWsRXzHkOEyp_bQcpU8bIa1jVO8jB",
     "tipo": "Richard Benson",
     "titolo": "Il demonio",
     "file": "audio/demonio.mp3",
-    "ogg": "ogg/demonio.ogg"
+    "ogg": "ogg/demonio.ogg",
+    "durata": 2.5
   },
   {
     "id": "1-qCJAI8GYHCjAJeQRil4CKxnRSMglgbI",
     "tipo": "vari",
     "titolo": "Dica dica",
     "file": "audio/dica_dica.mp3",
-    "ogg": "ogg/dica_dica.ogg"
+    "ogg": "ogg/dica_dica.ogg",
+    "durata": 2.5
   },
   {
     "id": "1x7vw3mFrzM3Bmvs9FVACTDzhc5oUQ5bT",
     "tipo": "Mario Giordano",
     "titolo": "lo diciamo qui",
     "file": "audio/diciamo_qui.mp3",
-    "ogg": "ogg/diciamo_qui.ogg"
+    "ogg": "ogg/diciamo_qui.ogg",
+    "durata": 3.8
   },
   {
     "id": "14CCTPkeQkv1PxasRGisXWus_kNUDtR6d",
     "tipo": "Spatalino",
     "titolo": "disgraziato",
     "file": "audio/disgraziato.mp3",
-    "ogg": "ogg/disgraziato.ogg"
+    "ogg": "ogg/disgraziato.ogg",
+    "durata": 2.0
   },
   {
     "id": "1iFvhsDQxNVrWZj68Q-I4761ydKm8zG6G",
     "tipo": "Parenzo",
     "titolo": "Parenzo e il dito",
     "file": "audio/dito_in_culo.mp3",
-    "ogg": "ogg/dito_in_culo.ogg"
+    "ogg": "ogg/dito_in_culo.ogg",
+    "durata": 2.7
   },
   {
     "id": "11oaU5_Cyt2yzYNxVjO6kUd6pQD2ga7IC",
     "tipo": "Parenzo",
     "titolo": "diversity",
     "file": "audio/diversity.mp3",
-    "ogg": "ogg/diversity.ogg"
+    "ogg": "ogg/diversity.ogg",
+    "durata": 1.0
   },
   {
     "id": "1MTuleNYopSR_pz2nApRMmXVNafEZCQDS",
     "tipo": "Orsini",
     "titolo": "dottore",
     "file": "audio/dottore.mp3",
-    "ogg": "ogg/dottore.ogg"
+    "ogg": "ogg/dottore.ogg",
+    "durata": 0.9
   },
   {
     "id": "1KgnaaCdlzE1yzbB4DE8Ofi70g1oCnAVF",
     "tipo": "Trump",
     "titolo": "drill baby drill",
     "file": "audio/drill_baby_drill.mp3",
-    "ogg": "ogg/drill_baby_drill.ogg"
+    "ogg": "ogg/drill_baby_drill.ogg",
+    "durata": 2.2
   },
   {
     "id": "11GV2Rs4cVKpMKeAl-h2WkGPp9iV6EIe6",
     "tipo": "vari",
     "titolo": "e sti cazzi",
     "file": "audio/e_sti_cazzi.mp3",
-    "ogg": "ogg/e_sti_cazzi.ogg"
+    "ogg": "ogg/e_sti_cazzi.ogg",
+    "durata": 6.2
   },
   {
     "id": "1KqZgxsf0CgBKEEJytYEXik4FTSADZTPB",
     "tipo": "Spatalino Parenzo",
     "titolo": "ebbro",
     "file": "audio/Ebbro.mp3",
-    "ogg": "ogg/Ebbro.ogg"
+    "ogg": "ogg/Ebbro.ogg",
+    "durata": 2.1
   },
   {
     "id": "1hO0_H4HUuhQnUOTv5eVAKZ0P9pB6FtON",
     "tipo": "Schlein",
     "titolo": "è cambiato il clima",
     "file": "audio/ecambiatoilclima.mp3",
-    "ogg": "ogg/ecambiatoilclima.ogg"
+    "ogg": "ogg/ecambiatoilclima.ogg",
+    "durata": 1.3
   },
   {
     "id": "1IDPlJFNMfpr3M6JEMGH7xGx5DprNB5cD",
     "tipo": "Jonathan da Prato",
     "titolo": "eeeee",
     "file": "audio/eeeee_jonathan.mp3",
-    "ogg": "ogg/eeeee_jonathan.ogg"
+    "ogg": "ogg/eeeee_jonathan.ogg",
+    "durata": 1.0
   },
   {
     "id": "1Rgb2bs7JY-dGcQsM6LxeBGBnO6Pyauxq",
     "tipo": "Spatalino",
     "titolo": "Egonu",
     "file": "audio/egonu.mp3",
-    "ogg": "ogg/egonu.ogg"
+    "ogg": "ogg/egonu.ogg",
+    "durata": 2.1
   },
   {
     "id": "1Jx_ESt3QMzNggepkcjWkdTrg5Z-giU9m",
     "tipo": "Mauro da Mantova",
     "titolo": "eh eh (la mitica risata)",
     "file": "audio/eh_eh.mp3",
-    "ogg": "ogg/eh_eh.ogg"
+    "ogg": "ogg/eh_eh.ogg",
+    "durata": 0.4
   },
   {
     "id": "144o4YPBDC8Pzpv3BZe_7y4PnctKPs17E",
     "tipo": "Barisoni",
     "titolo": "eh no",
     "file": "audio/eh_no.mp3",
-    "ogg": "ogg/eh_no.ogg"
+    "ogg": "ogg/eh_no.ogg",
+    "durata": 0.9
   },
   {
     "id": "16P-dwUOzs2pSKo3hxMteG6K-0g8j8r7N",
     "tipo": "Porro",
     "titolo": "ehilà",
     "file": "audio/ehila.mp3",
-    "ogg": "ogg/ehila.ogg"
+    "ogg": "ogg/ehila.ogg",
+    "durata": 1.0
   },
   {
     "id": "1BZNpcyOkhJpIyEYvwqdVmM2Gf5UydSlG",
     "tipo": "Ester",
     "titolo": "Buonasera",
     "file": "audio/ester.mp3",
-    "ogg": "ogg/ester.ogg"
+    "ogg": "ogg/ester.ogg",
+    "durata": 1.0
   },
   {
     "id": "13vG2emrYvMGgqK4ihL1OAlwXsJFwkhRK",
     "tipo": "Parenzo",
     "titolo": "evviva il borseggio",
     "file": "audio/evviva_borseggio.mp3",
-    "ogg": "ogg/evviva_borseggio.ogg"
+    "ogg": "ogg/evviva_borseggio.ogg",
+    "durata": 1.4
   },
   {
     "id": "1sOFVrPvgA1nJ4hbE-uFII4A8arJbw0hJ",
     "tipo": "Salvini",
     "titolo": "evviva Cruciani evviva La Zanzara",
     "file": "audio/evviva_cruciani_la_zanzara.mp3",
-    "ogg": "ogg/evviva_cruciani_la_zanzara.ogg"
+    "ogg": "ogg/evviva_cruciani_la_zanzara.ogg",
+    "durata": 2.0
   },
   {
     "id": "1Bq6A8BVh10AjWshF6rBj5l1SADLRvcwj",
     "tipo": "Spatalino",
     "titolo": "faaait faaait",
     "file": "audio/faaait.mp3",
-    "ogg": "ogg/faaait.ogg"
+    "ogg": "ogg/faaait.ogg",
+    "durata": 5.5
   },
   {
     "id": "1IXK9VRVr_eDnno0VhJA1XIB4Vtj9Dnvy",
     "tipo": "varie Rita De Crescenzo",
     "titolo": "fai l'amore?",
     "file": "audio/fai_l_amore.mp3",
-    "ogg": "ogg/fai_l_amore.ogg"
+    "ogg": "ogg/fai_l_amore.ogg",
+    "durata": 1.0
   },
   {
     "id": "1lcNztq2wUakhuXcQQ09CmVDRUdIk40c6",
     "tipo": "varie Rita De Crescenzo",
     "titolo": "fai l'amore? (audio completo)",
     "file": "audio/fai_l_amore_2.mp3",
-    "ogg": "ogg/fai_l_amore_2.ogg"
+    "ogg": "ogg/fai_l_amore_2.ogg",
+    "durata": 3.1
   },
   {
     "id": "1zFlEYN_SKoUBs2QqjR8OmWAngHAaWXp8",
     "tipo": "Capezzone",
     "titolo": "fammelo dire",
     "file": "audio/fammelo_dire.mp3",
-    "ogg": "ogg/fammelo_dire.ogg"
+    "ogg": "ogg/fammelo_dire.ogg",
+    "durata": 0.9
   },
   {
     "id": "1djCl7ytLcC-fMbDnyGNOkUNpU7eBCE4p",
     "tipo": "Pino Scotto",
     "titolo": "fate schifo merde",
     "file": "audio/fate_schifo.mp3",
-    "ogg": "ogg/fate_schifo.ogg"
+    "ogg": "ogg/fate_schifo.ogg",
+    "durata": 1.8
   },
   {
     "id": "1TGLzZRlwQfI8PqkovdHNLN5vPl96CD0t",
     "tipo": "Spatalino",
     "titolo": "fate una carica, travolgeteli",
     "file": "audio/fate_una_carica.mp3",
-    "ogg": "ogg/fate_una_carica.ogg"
+    "ogg": "ogg/fate_una_carica.ogg",
+    "durata": 6.7
   },
   {
     "id": "1rE4xMS5MVpkoF455Lhh-EneKliuvwCuT",
     "tipo": "Tamburini",
     "titolo": "fermi tutti un caxxo",
     "file": "audio/fermi_tutti.mp3",
-    "ogg": "ogg/fermi_tutti.ogg"
+    "ogg": "ogg/fermi_tutti.ogg",
+    "durata": 1.4
   },
   {
     "id": "10qi5HOBxkdovFm6w5Wi8S04fN-4ICRKR",
     "tipo": "Giuseppe Ricci",
     "titolo": "quella fessa de soreta",
     "file": "audio/fessa_d_soreta.mp3",
-    "ogg": "ogg/fessa_d_soreta.ogg"
+    "ogg": "ogg/fessa_d_soreta.ogg",
+    "durata": 3.9
   },
   {
     "id": "1owod7T9nMI1PDKkBVHnA-v9_rwLn2vWz",
     "tipo": "Emilio Fede",
     "titolo": "che figura di merda",
     "file": "audio/figura_di_merda.mp3",
-    "ogg": "ogg/figura_di_merda.ogg"
+    "ogg": "ogg/figura_di_merda.ogg",
+    "durata": 1.8
   },
   {
     "id": "1-16ZHRTZlgyH98eUx4dYOB0tHXBiDVHc",
     "tipo": "Spatalino",
     "titolo": "è ora di finiamola!",
     "file": "audio/finiamola.mp3",
-    "ogg": "ogg/finiamola.ogg"
+    "ogg": "ogg/finiamola.ogg",
+    "durata": 2.1
   },
   {
     "id": "1KsEBJqBOBoJp4l5OD3n3EHS2Ng8uEnGQ",
     "tipo": "Parenzo Freccero",
     "titolo": "Nuovo format",
     "file": "audio/format.mp3",
-    "ogg": "ogg/format.ogg"
+    "ogg": "ogg/format.ogg",
+    "durata": 10.1
   },
   {
     "id": "1reMf9W0RjzNjzk57amMkNCEWi5ZNdNd_",
     "tipo": "varie Francesco da Lecco",
     "titolo": "eri più serio nella tua stupidità",
     "file": "audio/francesco_lecco.mp3",
-    "ogg": "ogg/francesco_lecco.ogg"
+    "ogg": "ogg/francesco_lecco.ogg",
+    "durata": 2.9
   },
   {
     "id": "1h7emCLzkHDxa3jjkpXE1qzQRDYnnh4xR",
     "tipo": "Parenzo Cruciani",
     "titolo": "Francia o Spagna purché se magna",
     "file": "audio/francia_o_spagna.mp3",
-    "ogg": "ogg/francia_o_spagna.ogg"
+    "ogg": "ogg/francia_o_spagna.ogg",
+    "durata": 4.0
   },
   {
     "id": "1YrnzJ7qGEm1HzdMtHVQcyV1CYYe_YTLj",
     "tipo": "Anna da Roma",
     "titolo": "frocioneee",
     "file": "audio/frocioneee.mp3",
-    "ogg": "ogg/frocioneee.ogg"
+    "ogg": "ogg/frocioneee.ogg",
+    "durata": 1.4
   },
   {
     "id": "1VKTzh9PHoK5LvGUtbL4ZHBFE8HRSu9ma",
     "tipo": "Mimmo Blaze",
     "titolo": "io volevo fufu",
     "file": "audio/fufu.mp3",
-    "ogg": "ogg/fufu.ogg"
+    "ogg": "ogg/fufu.ogg",
+    "durata": 1.3
   },
   {
     "id": "1hFFD5YwP6qoRI-k2qleccrbsM3aaG-Pf",
     "tipo": "vari",
     "titolo": "Il Gabibbo il Gabibbo il Gabibbo",
     "file": "audio/gabibbo.mp3",
-    "ogg": "ogg/gabibbo.ogg"
+    "ogg": "ogg/gabibbo.ogg",
+    "durata": 9.7
   },
   {
     "id": "1OIpL0YMmtYCGug_LBeyp1D5OWpxKMHye",
     "tipo": "Parenzo",
     "titolo": "dateci il gas",
     "file": "audio/gas.mp3",
-    "ogg": "ogg/gas.ogg"
+    "ogg": "ogg/gas.ogg",
+    "durata": 1.0
   },
   {
     "id": "1bpB_VUGylVJk6Oq5Qj2a8OhYPNin_iAt",
     "tipo": "Petrella",
     "titolo": "Gates",
     "file": "audio/Gates.mp3",
-    "ogg": "ogg/Gates.ogg"
+    "ogg": "ogg/Gates.ogg",
+    "durata": 0.8
   },
   {
     "id": "1e1zBWDh0UGbvjQoABusrCWUEIxtEP3UF",
     "tipo": "Spatalino",
     "titolo": "gayyy",
     "file": "audio/Gayyy.mp3",
-    "ogg": "ogg/Gayyy.ogg"
+    "ogg": "ogg/Gayyy.ogg",
+    "durata": 2.1
   },
   {
     "id": "1CQlSSSWK94OpraZvqJyjvCRvQK3dsGCa",
     "tipo": "Giorgia Meloni",
     "titolo": "Giorgia Meloni speaking",
     "file": "audio/Giorgia Meloni speaking.mp3",
-    "ogg": "ogg/Giorgia Meloni speaking.ogg"
+    "ogg": "ogg/Giorgia Meloni speaking.ogg",
+    "durata": 1.4
   },
   {
     "id": "1mmsofsh7Jp4gGrQ5ZzpyDyZbZiTbPqKl",
     "tipo": "Cruciani",
     "titolo": "giù giù Dipré",
     "file": "audio/giu_dipre.mp3",
-    "ogg": "ogg/giu_dipre.ogg"
+    "ogg": "ogg/giu_dipre.ogg",
+    "durata": 1.1
   },
   {
     "id": "1DQA74jjDuaU_roxGzIB-8jNS4qKbCMy4",
     "tipo": "Cruciani",
     "titolo": "giù Roma",
     "file": "audio/giu_roma.mp3",
-    "ogg": "ogg/giu_roma.ogg"
+    "ogg": "ogg/giu_roma.ogg",
+    "durata": 0.5
   },
   {
     "id": "1RwxaSZ0mmR5LdIB_R-SAz7ODxkFx3NNM",
     "tipo": "Cruciani Del Debbio",
     "titolo": "Giuseppe basta!",
     "file": "audio/Giuseppe_basta.mp3",
-    "ogg": "ogg/Giuseppe_basta.ogg"
+    "ogg": "ogg/Giuseppe_basta.ogg",
+    "durata": 3.9
   },
   {
     "id": "1XUoilBuMuyFBgE-QbgWc7mPze-JLLkcr",
     "tipo": "Matrella",
     "titolo": "Giuseppe!",
     "file": "audio/giuseppe_matrella.mp3",
-    "ogg": "ogg/giuseppe_matrella.ogg"
+    "ogg": "ogg/giuseppe_matrella.ogg",
+    "durata": 0.6
   },
   {
     "id": "1MqQbFBQn_5fW8IVN0iDJbjwU5vR10vF_",
     "tipo": "Giuseppe Parenzo Barbuto",
     "titolo": "Giuseppeee, Parenzo imita la Barbuto",
     "file": "audio/giuseppeeee.mp3",
-    "ogg": "ogg/giuseppeeee.ogg"
+    "ogg": "ogg/giuseppeeee.ogg",
+    "durata": 1.3
   },
   {
     "id": "12DVl-Ax3k5x8JtCf1Tz-7GC4wHm2YLpQ",
     "tipo": "Vannacci",
     "titolo": "Grazie",
     "file": "audio/grazie.mp3",
-    "ogg": "ogg/grazie.ogg"
+    "ogg": "ogg/grazie.ogg",
+    "durata": 1.0
   },
   {
     "id": "1_QIef2woMDknxp1uBacxXKO9cG1-deEk",
     "tipo": "Mario Giordano",
     "titolo": "Gruber / Giordano",
     "file": "audio/Gruber_Giordano.mp3",
-    "ogg": "ogg/Gruber_Giordano.ogg"
+    "ogg": "ogg/Gruber_Giordano.ogg",
+    "durata": 2.0
   },
   {
     "id": "1Pahc3IFw6j-AK9CS51nd940_7ZClpJgn",
     "tipo": "varie",
     "titolo": "i gufi di Parenzo",
     "file": "audio/gufi.mp3",
-    "ogg": "ogg/gufi.ogg"
+    "ogg": "ogg/gufi.ogg",
+    "durata": 4.0
   },
   {
     "id": "149u-E3cDa3ogzsLDQGe_4hZmtAyvs6ea",
     "tipo": "Capezzone Parenzo",
     "titolo": "hai rotto il cazzo",
     "file": "audio/hai rotto il cazzo.mp3",
-    "ogg": "ogg/hai rotto il cazzo.ogg"
+    "ogg": "ogg/hai rotto il cazzo.ogg",
+    "durata": 1.2
   },
   {
     "id": "1ak2fJMZAkHDTA2OHgNay_uv_Yl6bSkHN",
     "tipo": "Tajani",
     "titolo": "happy birthday America",
     "file": "audio/happy_birthday_america.mp3",
-    "ogg": "ogg/happy_birthday_america.ogg"
+    "ogg": "ogg/happy_birthday_america.ogg",
+    "durata": 1.4
   },
   {
     "id": "1pBxwPsSwKGTe-f8NIMCR1z40SjmLeJVP",
     "tipo": "Mimmo Blaze",
     "titolo": "ho fottuto la sistema bro",
     "file": "audio/ho_fottuto_la_sistema.mp3",
-    "ogg": "ogg/ho_fottuto_la_sistema.ogg"
+    "ogg": "ogg/ho_fottuto_la_sistema.ogg",
+    "durata": 2.4
   },
   {
     "id": "17-4Or2tnBQlnRHqS21jhw-fpWa7YDg2P",
     "tipo": "parrucchiera siciliana",
     "titolo": "ho strappato l'INPS",
     "file": "audio/ho_strappato_l_INPS.mp3",
-    "ogg": "ogg/ho_strappato_l_INPS.ogg"
+    "ogg": "ogg/ho_strappato_l_INPS.ogg",
+    "durata": 3.6
   },
   {
     "id": "1TUfMmCqmJK4ORsCxN41cT4V4WPYTCCke",
     "tipo": "Trump",
     "titolo": "illegally",
     "file": "audio/illegally.mp3",
-    "ogg": "ogg/illegally.ogg"
+    "ogg": "ogg/illegally.ogg",
+    "durata": 1.1
   },
   {
     "id": "191hA6-QX7pU-jh6zX5ew4S_0JYJC2buZ",
     "tipo": "Cruciani",
     "titolo": "hai la voce impastata",
     "file": "audio/impastata.mp3",
-    "ogg": "ogg/impastata.ogg"
+    "ogg": "ogg/impastata.ogg",
+    "durata": 1.8
   },
   {
     "id": "1c4Ne24ghPbflIa9iF40RAN_JIH6enBAV",
     "tipo": "Cruciani",
     "titolo": "Saluti da Catanzaro",
     "file": "audio/intuu.mp3",
-    "ogg": "ogg/intuu.ogg"
+    "ogg": "ogg/intuu.ogg",
+    "durata": 7.7
   },
   {
     "id": "1R0Y3bU40frYXAenRdntBAoj5BlEaL0G9",
     "tipo": "Spatalino",
     "titolo": "Spatalino verso sconnesso",
     "file": "audio/islamica.mp3",
-    "ogg": "ogg/islamica.ogg"
+    "ogg": "ogg/islamica.ogg",
+    "durata": 3.4
   },
   {
     "id": "1eEikrcd3Rk6KiiIPTuAiiO3bFP0Z2gIk",
     "tipo": "Cruciani",
     "titolo": "Italiani",
     "file": "audio/italiani.mp3",
-    "ogg": "ogg/italiani.ogg"
+    "ogg": "ogg/italiani.ogg",
+    "durata": 2.6
   },
   {
     "id": "176xUDkPYZ-AwyAB4UD5q0MHQBPiPnUiP",
     "tipo": "varie Rita De Crescenzo",
     "titolo": "italiani!",
     "file": "audio/italiani_de_crescenzo.mp3",
-    "ogg": "ogg/italiani_de_crescenzo.ogg"
+    "ogg": "ogg/italiani_de_crescenzo.ogg",
+    "durata": 1.6
   },
   {
     "id": "1a9Bx3ScnKUmdNPzK16w1DNySkeYm8n53",
     "tipo": "Trump",
     "titolo": "kissing my ass",
     "file": "audio/kissing_my_ass.mp3",
-    "ogg": "ogg/kissing_my_ass.ogg"
+    "ogg": "ogg/kissing_my_ass.ogg",
+    "durata": 1.2
   },
   {
     "id": "15aqHpuAMTbDUmufC5YxtM00IZAmKH2ob",
     "tipo": "Richard Benson",
     "titolo": "La droga leggera",
     "file": "audio/la_droga_leggera.mp3",
-    "ogg": "ogg/la_droga_leggera.ogg"
+    "ogg": "ogg/la_droga_leggera.ogg",
+    "durata": 2.7
   },
   {
     "id": "19X6GgFWmdWbGn0a738xzo4aMdNMjA4RB",
     "tipo": "varie Tamburello",
     "titolo": "la Renault nella fronte",
     "file": "audio/la_renault.mp3",
-    "ogg": "ogg/la_renault.ogg"
+    "ogg": "ogg/la_renault.ogg",
+    "durata": 3.4
   },
   {
     "id": "1QNXAUXWzd1W7lwfWBtohoBSQz0uIQIa1",
     "tipo": "Giuseppe Ricci",
     "titolo": "la sporca dozzina",
     "file": "audio/la_sporca_dozzina.mp3",
-    "ogg": "ogg/la_sporca_dozzina.ogg"
+    "ogg": "ogg/la_sporca_dozzina.ogg",
+    "durata": 3.6
   },
   {
     "id": "1dZmj0Yhc1xmu01zbx0Zx045lktWVgpkl",
     "tipo": "Joe Formaggio",
     "titolo": "spero che un leon lo magna",
     "file": "audio/leon_lo_magna.mp3",
-    "ogg": "ogg/leon_lo_magna.ogg"
+    "ogg": "ogg/leon_lo_magna.ogg",
+    "durata": 1.9
   },
   {
     "id": "1uHYPeulUOZzcukbJ9DQutxs9p7Tn308I",
     "tipo": "Parenzo",
     "titolo": "L'ha detto Draghi",
     "file": "audio/lhadettodraghi.mp3",
-    "ogg": "ogg/lhadettodraghi.ogg"
+    "ogg": "ogg/lhadettodraghi.ogg",
+    "durata": 1.8
   },
   {
     "id": "1QbCCW9-cNAypWnCJzjDXjoFSx7K2DIFs",
     "tipo": "Mario Giordano",
     "titolo": "liberiamo le case!",
     "file": "audio/liberiamo_le_case.mp3",
-    "ogg": "ogg/liberiamo_le_case.ogg"
+    "ogg": "ogg/liberiamo_le_case.ogg",
+    "durata": 1.7
   },
   {
     "id": "1avKuIQy-CQEHl2Nc5ZLvGWayNLP3l7r3",
     "tipo": "Marco Violi",
     "titolo": "e Logic Feo",
     "file": "audio/logic_feo.mp3",
-    "ogg": "ogg/logic_feo.ogg"
+    "ogg": "ogg/logic_feo.ogg",
+    "durata": 2.2
   },
   {
     "id": "1m1bbvR6k01Dr30onm5N8MfSguUnuWyau",
     "tipo": "Cruciani",
     "titolo": "ma in quale città?",
     "file": "audio/Ma in quale citta.mp3",
-    "ogg": "ogg/Ma in quale citta.ogg"
+    "ogg": "ogg/Ma in quale citta.ogg",
+    "durata": 10.9
   },
   {
     "id": "1NybFSkA9i0awJtlCuVxqefstH0xpMfgn",
     "tipo": "Barisoni",
     "titolo": "ma lavorare mai è",
     "file": "audio/ma_lavorare_mai.mp3",
-    "ogg": "ogg/ma_lavorare_mai.ogg"
+    "ogg": "ogg/ma_lavorare_mai.ogg",
+    "durata": 1.4
   },
   {
     "id": "1ImAo686GbFuRUxWtqAQYBGMmzVpeInR7",
     "tipo": "varie",
     "titolo": "ma non ti vergogni",
     "file": "audio/ma_non_ti_vergogni.mp3",
-    "ogg": "ogg/ma_non_ti_vergogni.ogg"
+    "ogg": "ogg/ma_non_ti_vergogni.ogg",
+    "durata": 1.4
   },
   {
     "id": "1vlRS5x-9RWiCyeF3FgHlUMVrOdt75zLT",
     "tipo": "varie Don James Organisti",
     "titolo": "ma nooo",
     "file": "audio/ma_nooo.mp3",
-    "ogg": "ogg/ma_nooo.ogg"
+    "ogg": "ogg/ma_nooo.ogg",
+    "durata": 1.6
   },
   {
     "id": "1USBO5NWWeptechU0CXxYvD_HOPTgEawd",
     "tipo": "Elenoire Ferruzzi",
     "titolo": "ma vai a fanculo",
     "file": "audio/ma_vai_a_fanc.mp3",
-    "ogg": "ogg/ma_vai_a_fanc.ogg"
+    "ogg": "ogg/ma_vai_a_fanc.ogg",
+    "durata": 4.8
   },
   {
     "id": "13BPuR2BOCF7tY9SMlSR6n3ex7eLVz_qY",
     "tipo": "Spatalino",
     "titolo": "Macroon",
     "file": "audio/macroon.mp3",
-    "ogg": "ogg/macroon.ogg"
+    "ogg": "ogg/macroon.ogg",
+    "durata": 2.2
   },
   {
     "id": "1tK-9suEwv5G3eiU2AeaXDHCJ6u9C72rT",
     "tipo": "Cruciani",
     "titolo": "magari magari",
     "file": "audio/magari.mp3",
-    "ogg": "ogg/magari.ogg"
+    "ogg": "ogg/magari.ogg",
+    "durata": 3.2
   },
   {
     "id": "1CksSad4K0X9Qfaz55w5BdcJg-h5nznOF",
     "tipo": "Spatalino",
     "titolo": "maiale",
     "file": "audio/maiale.mp3",
-    "ogg": "ogg/maiale.ogg"
+    "ogg": "ogg/maiale.ogg",
+    "durata": 1.2
   },
   {
     "id": "1OURn_QHrj5ifEUjop6MlT5FAfbqZtnf3",
     "tipo": "varie",
     "titolo": "maionese maionese",
     "file": "audio/maionese.mp3",
-    "ogg": "ogg/maionese.ogg"
+    "ogg": "ogg/maionese.ogg",
+    "durata": 2.6
   },
   {
     "id": "1KJ-C7Zbf8r1y5LADsI9FNgrWL2__Hj2I",
     "tipo": "Spatalino",
     "titolo": "mamma mia",
     "file": "audio/mamma_mia.mp3",
-    "ogg": "ogg/mamma_mia.ogg"
+    "ogg": "ogg/mamma_mia.ogg",
+    "durata": 1.5
   },
   {
     "id": "1ocICBpstEqhwli38qMJ0RUJemXiw0Jf0",
     "tipo": "varie Rita De Crescenzo",
     "titolo": "Manuele!",
     "file": "audio/manuele.mp3",
-    "ogg": "ogg/manuele.ogg"
+    "ogg": "ogg/manuele.ogg",
+    "durata": 1.8
   },
   {
     "id": "1ZM5oHgyIxPLiug6VgvaGw5WlfZbRtpzH",
     "tipo": "Wanna Marchi",
     "titolo": "andate a fanculo!",
     "file": "audio/marchi_fanculo.mp3",
-    "ogg": "ogg/marchi_fanculo.ogg"
+    "ogg": "ogg/marchi_fanculo.ogg",
+    "durata": 1.5
   },
   {
     "id": "1YQmGXsNpVKyMuHNW7sYBjg6eqMZn-6c1",
     "tipo": "Mario Giordano",
     "titolo": "Marcooo",
     "file": "audio/marcooo.mp3",
-    "ogg": "ogg/marcooo.ogg"
+    "ogg": "ogg/marcooo.ogg",
+    "durata": 2.9
   },
   {
     "id": "17Nu5t4kWXK9hlMZDB9TeXOcxVqI2QJFo",
     "tipo": "Adinolfi",
     "titolo": "vi piace un mondo così?",
     "file": "audio/Mario Adinolfi a voi piace un mondo così.mp3",
-    "ogg": "ogg/Mario Adinolfi a voi piace un mondo così.ogg"
+    "ogg": "ogg/Mario Adinolfi a voi piace un mondo così.ogg",
+    "durata": 4.4
   },
   {
     "id": "13p1-iI9fRA8QtvNwejHXMWWonQGod4ue",
     "tipo": "Cruciani",
     "titolo": "Mascalzone",
     "file": "audio/mascalzone.mp3",
-    "ogg": "ogg/mascalzone.ogg"
+    "ogg": "ogg/mascalzone.ogg",
+    "durata": 5.3
   },
   {
     "id": "1kOlBqadf4G98nEuX8eCpM1fnWo91tChG",
     "tipo": "Parenzo",
     "titolo": "caro Matteo io ti sono vicino",
     "file": "audio/matteo_vicino.mp3",
-    "ogg": "ogg/matteo_vicino.ogg"
+    "ogg": "ogg/matteo_vicino.ogg",
+    "durata": 2.5
   },
   {
     "id": "14W8QPV6vQWwVRVxncHV9dXW6IeXaD3Ur",
     "tipo": "Efe Bal",
     "titolo": "Meloniii",
     "file": "audio/meloni.mp3",
-    "ogg": "ogg/meloni.ogg"
+    "ogg": "ogg/meloni.ogg",
+    "durata": 1.1
   },
   {
     "id": "1baIOAy1eRsJuwGlU7v_tZuQr6o0_ZeCf",
     "tipo": "Meluzzi",
     "titolo": "La querela di Meluzzi",
     "file": "audio/meluzzi_querela.mp3",
-    "ogg": "ogg/meluzzi_querela.ogg"
+    "ogg": "ogg/meluzzi_querela.ogg",
+    "durata": 1.4
   },
   {
     "id": "1_ywXXMi08adrATxZebE0qrmgksGQtBPF",
     "tipo": "vari",
     "titolo": "Menagramo",
     "file": "audio/menagramo.mp3",
-    "ogg": "ogg/menagramo.ogg"
+    "ogg": "ogg/menagramo.ogg",
+    "durata": 1.8
   },
   {
     "id": "1HZOvqcI2ygMfYsgSFalWSB4ydYO3aCsm",
     "tipo": "Cruciani",
     "titolo": "mi piace menarmelo",
     "file": "audio/menarmelo.mp3",
-    "ogg": "ogg/menarmelo.ogg"
+    "ogg": "ogg/menarmelo.ogg",
+    "durata": 2.5
   },
   {
     "id": "1V2bIIP98uuK3gOPkye1EcwbDzQAVPjgK",
     "tipo": "Anna da Roma",
     "titolo": "è una merda",
     "file": "audio/merda.mp3",
-    "ogg": "ogg/merda.ogg"
+    "ogg": "ogg/merda.ogg",
+    "durata": 1.0
   },
   {
     "id": "1GzQeqXBJxdB-09QWz49NA3AQDoVB9lbd",
     "tipo": "Giuseppe Ricci",
     "titolo": "Adesso mi avete rotto i...",
     "file": "audio/Mi avete rotto.mp3",
-    "ogg": "ogg/Mi avete rotto.ogg"
+    "ogg": "ogg/Mi avete rotto.ogg",
+    "durata": 2.2
   },
   {
     "id": "12uQeD2JduIqgb20ZGFt82DzRFGYioGey",
     "tipo": "SteTrading",
     "titolo": "mi sembra giusto",
     "file": "audio/mi_sembra_giusto.mp3",
-    "ogg": "ogg/mi_sembra_giusto.ogg"
+    "ogg": "ogg/mi_sembra_giusto.ogg",
+    "durata": 1.1
   },
   {
     "id": "1Fmzc3ibXd-hVJxyXrzx_3sOiQa305Ct_",
     "tipo": "Pino Scotto",
     "titolo": "mi sono rotto il cazzo",
     "file": "audio/mi_sono_rotto.mp3",
-    "ogg": "ogg/mi_sono_rotto.ogg"
+    "ogg": "ogg/mi_sono_rotto.ogg",
+    "durata": 6.8
   },
   {
     "id": "1NUjcbO8w8hvxdgStzNZTu-iE9SKUqP_8",
     "tipo": "Parenzo",
     "titolo": "Miao",
     "file": "audio/miao.mp3",
-    "ogg": "ogg/miao.ogg"
+    "ogg": "ogg/miao.ogg",
+    "durata": 5.6
   },
   {
     "id": "1VlEsUsDpduoUVUyIVggeKa_uIBtrZk8c",
     "tipo": "varie",
     "titolo": "un pochettino di misto dai",
     "file": "audio/misto.mp3",
-    "ogg": "ogg/misto.ogg"
+    "ogg": "ogg/misto.ogg",
+    "durata": 1.6
   },
   {
     "id": "15Hz_HR3xBGqlC9RCiPkmTApbOZZHLfI2",
     "tipo": "Tajani",
     "titolo": "mmm",
     "file": "audio/mmm.mp3",
-    "ogg": "ogg/mmm.ogg"
+    "ogg": "ogg/mmm.ogg",
+    "durata": 1.2
   },
   {
     "id": "1qkh_1qhPzQTOrjb89WaPqWmV5GaD3a-d",
     "tipo": "Moggi",
     "titolo": "Ma vai a cagare vai",
     "file": "audio/moggi.mp3",
-    "ogg": "ogg/moggi.ogg"
+    "ogg": "ogg/moggi.ogg",
+    "durata": 2.0
   },
   {
     "id": "1H2cIN85LhFBOPfx9sRZLhPr77xDsTIYK",
     "tipo": "Mauro Giannini Pennabilli",
     "titolo": "andate e moltiplicatevi",
     "file": "audio/moltiplicatevi.mp3",
-    "ogg": "ogg/moltiplicatevi.ogg"
+    "ogg": "ogg/moltiplicatevi.ogg",
+    "durata": 3.7
   },
   {
     "id": "1bPJo3gKgE2IOIpEqwThJuDpQj7zeUF6t",
     "tipo": "vari",
     "titolo": "mugugno",
     "file": "audio/mugugno.mp3",
-    "ogg": "ogg/mugugno.ogg"
+    "ogg": "ogg/mugugno.ogg",
+    "durata": 0.8
   },
   {
     "id": "17vuMtMfYlZhbY8dnZC3KyQrHKcR0eVhG",
     "tipo": "varie Parente",
     "titolo": "mugugno 2",
     "file": "audio/mugugno2.mp3",
-    "ogg": "ogg/mugugno2.ogg"
+    "ogg": "ogg/mugugno2.ogg",
+    "durata": 0.8
   },
   {
     "id": "1WNgAsH7Ih__clmfOLu4WGWI9FPIY0WCn",
     "tipo": "Cruciani",
     "titolo": "musica musica",
     "file": "audio/musica_musica.mp3",
-    "ogg": "ogg/musica_musica.ogg"
+    "ogg": "ogg/musica_musica.ogg",
+    "durata": 1.5
   },
   {
     "id": "1oYnJR00XkbiJUiuqazbUVj8TdGiGjYQm",
     "tipo": "Marco Violi",
     "titolo": "è mussolinho",
     "file": "audio/mussolinho.mp3",
-    "ogg": "ogg/mussolinho.ogg"
+    "ogg": "ogg/mussolinho.ogg",
+    "durata": 1.5
   },
   {
     "id": "1Lv5xEvFFcy84Uf3Z5YNm9vZeapXH4X9b",
     "tipo": "vari",
     "titolo": "naturalmente",
     "file": "audio/naturalmente.mp3",
-    "ogg": "ogg/naturalmente.ogg"
+    "ogg": "ogg/naturalmente.ogg",
+    "durata": 1.0
   },
   {
     "id": "1oJOTjXuyZWHF-theaDASL2BBwYsg0xdv",
     "tipo": "Papa",
     "titolo": "negosiare",
     "file": "audio/negosiare.mp3",
-    "ogg": "ogg/negosiare.ogg"
+    "ogg": "ogg/negosiare.ogg",
+    "durata": 1.4
   },
   {
     "id": "1BK-OO8LbANSBqYvulG4zRc3Ji_tBM5j3",
     "tipo": "Spatalino",
     "titolo": "Netanyahu",
     "file": "audio/Netanyahu.mp3",
-    "ogg": "ogg/Netanyahu.ogg"
+    "ogg": "ogg/Netanyahu.ogg",
+    "durata": 1.8
   },
   {
     "id": "1oxmivgooukBN7uay8OwrAHWDCjEyK6HP",
     "tipo": "Lacerenza",
     "titolo": "nitrito",
     "file": "audio/nitrito.mp3",
-    "ogg": "ogg/nitrito.ogg"
+    "ogg": "ogg/nitrito.ogg",
+    "durata": 2.8
   },
   {
     "id": "1qWnfnZbqSXBQ8eTqU63Sm0ro4tcHPDrm",
     "tipo": "covid",
     "titolo": "Non ce n'è COVID",
     "file": "audio/no_covid.mp3",
-    "ogg": "ogg/no_covid.ogg"
+    "ogg": "ogg/no_covid.ogg",
+    "durata": 3.1
   },
   {
     "id": "1kTw_tRvRNMRZYzjKBFQ-g4-hw5aaycCN",
     "tipo": "Parenzo",
     "titolo": "No green pass",
     "file": "audio/no_green_pass.mp3",
-    "ogg": "ogg/no_green_pass.ogg"
+    "ogg": "ogg/no_green_pass.ogg",
+    "durata": 3.3
   },
   {
     "id": "1Kj5nhWLwmrtcl2iQAUS0WGh1yjrzZLRk",
     "tipo": "Meluzzi",
     "titolo": "Noi, Alessandro I",
     "file": "audio/noi.mp3",
-    "ogg": "ogg/noi.ogg"
+    "ogg": "ogg/noi.ogg",
+    "durata": 9.2
   },
   {
     "id": "1LXufKll6MoTg6KnlIhpVQpWaIFC0-_Sa",
     "tipo": "varie",
     "titolo": "nomi arabi",
     "file": "audio/nomi.mp3",
-    "ogg": "ogg/nomi.ogg"
+    "ogg": "ogg/nomi.ogg",
+    "durata": 2.6
   },
   {
     "id": "1JEevW9BQVfBkUYyX0TIsECkRy2U0peRG",
     "tipo": "Cruciani",
     "titolo": "io non mi sento colpevole",
     "file": "audio/non_colpevole.mp3",
-    "ogg": "ogg/non_colpevole.ogg"
+    "ogg": "ogg/non_colpevole.ogg",
+    "durata": 2.2
   },
   {
     "id": "1Wo0NU12eDhDd3bNcni_0G6dV3v_0QQK0",
     "tipo": "Spatalino",
     "titolo": "Parenzo non ha tempo",
     "file": "audio/non_ha_tempo.mp3",
-    "ogg": "ogg/non_ha_tempo.ogg"
+    "ogg": "ogg/non_ha_tempo.ogg",
+    "durata": 4.1
   },
   {
     "id": "1iu3HRtSrVzaTUXm8mHJ3X_69OgD826lv",
     "tipo": "vari Beatrice",
     "titolo": "non rompere i coglioni",
     "file": "audio/non_rompere.mp3",
-    "ogg": "ogg/non_rompere.ogg"
+    "ogg": "ogg/non_rompere.ogg",
+    "durata": 2.5
   },
   {
     "id": "1GXN2D2hNsR7dsPNOnrP6GaC8ZTzRtx1D",
     "tipo": "Richard Benson",
     "titolo": "Non sei più rock? Non sei più metal?",
     "file": "audio/non_sei_piu_rock.mp3",
-    "ogg": "ogg/non_sei_piu_rock.ogg"
+    "ogg": "ogg/non_sei_piu_rock.ogg",
+    "durata": 6.2
   },
   {
     "id": "1HOfKVf7uAvQLwFx7RbGA5gRoF3J6izi8",
     "tipo": "Salvini",
     "titolo": "no no no no",
     "file": "audio/NoNoNoNo.mp3",
-    "ogg": "ogg/NoNoNoNo.ogg"
+    "ogg": "ogg/NoNoNoNo.ogg",
+    "durata": 2.8
   },
   {
     "id": "1BdCQRndPB34n5wF7hx5CEa22suRmSTDG",
     "tipo": "Cruciani",
     "titolo": "nostra Colonna",
     "file": "audio/nostra_colonna.mp3",
-    "ogg": "ogg/nostra_colonna.ogg"
+    "ogg": "ogg/nostra_colonna.ogg",
+    "durata": 2.8
   },
   {
     "id": "1Yzot0CaJjSlcBltwLl5GiEUj9uM-_Kw2",
     "tipo": "Barisoni Cruciani",
     "titolo": "il nulla assoluto",
     "file": "audio/nulla_assoluto.mp3",
-    "ogg": "ogg/nulla_assoluto.ogg"
+    "ogg": "ogg/nulla_assoluto.ogg",
+    "durata": 7.6
   },
   {
     "id": "1y5ft7dwu4uZqPfG73L7MxBLjgNQzR-Hl",
     "tipo": "Mario Giordano",
     "titolo": "dammi 'sto numero",
     "file": "audio/numero.mp3",
-    "ogg": "ogg/numero.ogg"
+    "ogg": "ogg/numero.ogg",
+    "durata": 1.3
   },
   {
     "id": "1CRzrx8eOojTaC4SsJvJRJcLhFzsg-4zW",
     "tipo": "Matrella",
     "titolo": "oddio",
     "file": "audio/oddio.mp3",
-    "ogg": "ogg/oddio.ogg"
+    "ogg": "ogg/oddio.ogg",
+    "durata": 0.8
   },
   {
     "id": "1dF2Z8Q-A44qUn4y0QMriLVsMSN3_7AhI",
     "tipo": "Annarita Briganti",
     "titolo": "ogni minuto ogni minuto",
     "file": "audio/ogni_minuto.mp3",
-    "ogg": "ogg/ogni_minuto.ogg"
+    "ogg": "ogg/ogni_minuto.ogg",
+    "durata": 2.4
   },
   {
     "id": "1Ny5r0-MC_8PfMeRMZaGQjSFKZ_2gjQNC",
     "tipo": "varie",
     "titolo": "oh calmatevi",
     "file": "audio/oh_calmatevi.mp3",
-    "ogg": "ogg/oh_calmatevi.ogg"
+    "ogg": "ogg/oh_calmatevi.ogg",
+    "durata": 1.1
   },
   {
     "id": "1Qj72yuEuSsRo2UGLWpEp4Sw2jRY_IqjP",
     "tipo": "Wanna Marchi",
     "titolo": "ooo lardosa!",
     "file": "audio/ooo_lardosa.mp3",
-    "ogg": "ogg/ooo_lardosa.ogg"
+    "ogg": "ogg/ooo_lardosa.ogg",
+    "durata": 2.2
   },
   {
     "id": "1mPAJmSz2iWZYStcs6gZo3Q8nigx5WuRo",
     "tipo": "intro",
     "titolo": "Va ora in onda",
     "file": "audio/ortolano.mp3",
-    "ogg": "ogg/ortolano.ogg"
+    "ogg": "ogg/ortolano.ogg",
+    "durata": 6.7
   },
   {
     "id": "1aqWC2inQ7NsBfx5yyFJTVQd9AhMyfnaJ",
     "tipo": "Parenzo",
     "titolo": "Ottimo",
     "file": "audio/ottimo.mp3",
-    "ogg": "ogg/ottimo.ogg"
+    "ogg": "ogg/ottimo.ogg",
+    "durata": 1.0
   },
   {
     "id": "13FQ3fFAV6GSUHNgHqzzQWsx0QSjXidZo",
     "tipo": "varie",
     "titolo": "c'è una pace, c'è un'armonia",
     "file": "audio/pace_armonia.mp3",
-    "ogg": "ogg/pace_armonia.ogg"
+    "ogg": "ogg/pace_armonia.ogg",
+    "durata": 4.1
   },
   {
     "id": "1hpg_byMyuVtb2IBgvG5YP6zUSJk4KjVn",
     "tipo": "Barisoni",
     "titolo": "e poi paga sempre Pantalone",
     "file": "audio/paga_pantalone.mp3",
-    "ogg": "ogg/paga_pantalone.ogg"
+    "ogg": "ogg/paga_pantalone.ogg",
+    "durata": 2.4
   },
   {
     "id": "1pdSOkXOsChCwCPnLUbUIsFrJAnzFEUna",
     "tipo": "Pappalardo",
     "titolo": "Pappalardo contro Macron",
     "file": "audio/Pappalardo_vs_Macron.mp3",
-    "ogg": "ogg/Pappalardo_vs_Macron.ogg"
+    "ogg": "ogg/Pappalardo_vs_Macron.ogg",
+    "durata": 5.1
   },
   {
     "id": "1Sv_JuzWZku8IZJsr8Q7SRoY5_0igN4HK",
     "tipo": "Maurizia Paradiso Parenzo",
     "titolo": "nano circonciso",
     "file": "audio/paradiso_circonciso.mp3",
-    "ogg": "ogg/paradiso_circonciso.ogg"
+    "ogg": "ogg/paradiso_circonciso.ogg",
+    "durata": 2.3
   },
   {
     "id": "125m7eueGURv4foGdVYjD55f6ygUlyS9d",
     "tipo": "Maurizia Paradiso",
     "titolo": "essere lasciati",
     "file": "audio/paradiso_lasciato.mp3",
-    "ogg": "ogg/paradiso_lasciato.ogg"
+    "ogg": "ogg/paradiso_lasciato.ogg",
+    "durata": 3.8
   },
   {
     "id": "1O6uZ5k1PqtSYS866W6udV7gQu-qmzhGa",
     "tipo": "Maurizia Paradiso",
     "titolo": "nooooo",
     "file": "audio/paradiso_nooo.mp3",
-    "ogg": "ogg/paradiso_nooo.ogg"
+    "ogg": "ogg/paradiso_nooo.ogg",
+    "durata": 1.4
   },
   {
     "id": "1zNzxPTSvkbSG_WW6-mQfMDgzMGKBQLpX",
     "tipo": "Maurizia Paradiso",
     "titolo": "rivoglio il pisello",
     "file": "audio/paradiso_pisello.mp3",
-    "ogg": "ogg/paradiso_pisello.ogg"
+    "ogg": "ogg/paradiso_pisello.ogg",
+    "durata": 2.5
   },
   {
     "id": "1kcG3qY6C2IgjDDVf2EOjveOnVDroeqbI",
     "tipo": "Maurizia Paradiso",
     "titolo": "ospite Ruggiero",
     "file": "audio/paradiso_ruggiero.mp3",
-    "ogg": "ogg/paradiso_ruggiero.ogg"
+    "ogg": "ogg/paradiso_ruggiero.ogg",
+    "durata": 2.9
   },
   {
     "id": "1-fPziJhG5tG9pGXqsQsbiHmP--RSTwXE",
     "tipo": "Maurizia Paradiso",
     "titolo": "non sopporto gli uomini",
     "file": "audio/paradiso_uomini.mp3",
-    "ogg": "ogg/paradiso_uomini.ogg"
+    "ogg": "ogg/paradiso_uomini.ogg",
+    "durata": 2.3
   },
   {
     "id": "1XrkJXzpl8S_QHthIKDwaShHlPXtdy1Aj",
     "tipo": "Maurizia Paradiso",
     "titolo": "la vita e la saponetta",
     "file": "audio/paradiso_vita.mp3",
-    "ogg": "ogg/paradiso_vita.ogg"
+    "ogg": "ogg/paradiso_vita.ogg",
+    "durata": 5.8
   },
   {
     "id": "1YYxAgs1SImHqkZdrptjVaAPvkSAzOLPp",
     "tipo": "Parenzo",
     "titolo": "Soumahoro miglior italiano",
     "file": "audio/Parenzo Soumahoro.mp3",
-    "ogg": "ogg/Parenzo Soumahoro.ogg"
+    "ogg": "ogg/Parenzo Soumahoro.ogg",
+    "durata": 5.5
   },
   {
     "id": "1M8OBL78PPRzoaaZJf2lLL11KyRXrygQC",
     "tipo": "Matrella Parenzo",
     "titolo": "Parenzo!",
     "file": "audio/parenzo.mp3",
-    "ogg": "ogg/parenzo.ogg"
+    "ogg": "ogg/parenzo.ogg",
+    "durata": 0.9
   },
   {
     "id": "1UXRIOcIJVOepsBiF2Na0aZVaNBHn3XWp",
     "tipo": "Parenzo Mirkoro U",
     "titolo": "Parenzo buscettone",
     "file": "audio/parenzo_buscettone.mp3",
-    "ogg": "ogg/parenzo_buscettone.ogg"
+    "ogg": "ogg/parenzo_buscettone.ogg",
+    "durata": 1.9
   },
   {
     "id": "1VfOn2YJaco5vw3nT-lyKmGCkyxeuvwQx",
     "tipo": "Parenzo",
     "titolo": "Ordine telefonico hotel",
     "file": "audio/Parenzo_cocktail.mp3",
-    "ogg": "ogg/Parenzo_cocktail.ogg"
+    "ogg": "ogg/Parenzo_cocktail.ogg",
+    "durata": 8.6
   },
   {
     "id": "14YybYvcV-Iin-VW4jDVxV-a08Cx4cU0X",
     "tipo": "Parenzo",
     "titolo": "Il ghiaccio dello spritzino",
     "file": "audio/parenzo_ghiaccio.mp3",
-    "ogg": "ogg/parenzo_ghiaccio.ogg"
+    "ogg": "ogg/parenzo_ghiaccio.ogg",
+    "durata": 3.0
   },
   {
     "id": "1pVRWeOPtQQIZuKmgws5omjEDMJAp5H3A",
     "tipo": "Parenzo",
     "titolo": "Godimento?",
     "file": "audio/Parenzo_gode.mp3",
-    "ogg": "ogg/Parenzo_gode.ogg"
+    "ogg": "ogg/Parenzo_gode.ogg",
+    "durata": 3.6
   },
   {
     "id": "12mY5dohgv8UZdLhN-wZsYDQ-5H9NYmUt",
     "tipo": "Parenzo",
     "titolo": "mmm",
     "file": "audio/parenzo_mmm.mp3",
-    "ogg": "ogg/parenzo_mmm.ogg"
+    "ogg": "ogg/parenzo_mmm.ogg",
+    "durata": 0.4
   },
   {
     "id": "1CQI7cm04vvWjYtB9CIU3h5vupZ8JPBEs",
     "tipo": "Parenzo",
     "titolo": "nooo 2",
     "file": "audio/parenzo_nooo2.mp3",
-    "ogg": "ogg/parenzo_nooo2.ogg"
+    "ogg": "ogg/parenzo_nooo2.ogg",
+    "durata": 1.9
   },
   {
     "id": "1czHDh6oO1ubhXC9hIfUfIynPgHcMOPdI",
     "tipo": "Parenzo",
     "titolo": "Parenzo... rutto",
     "file": "audio/parenzo_rutto.mp3",
-    "ogg": "ogg/parenzo_rutto.ogg"
+    "ogg": "ogg/parenzo_rutto.ogg",
+    "durata": 1.1
   },
   {
     "id": "1W3qVyGZHSqUyVPiRdj22iDYd5t4GStz3",
     "tipo": "varie Parenzo",
     "titolo": "scorreggia dedicata a Parenzo",
     "file": "audio/parenzo_scorreggia.mp3",
-    "ogg": "ogg/parenzo_scorreggia.ogg"
+    "ogg": "ogg/parenzo_scorreggia.ogg",
+    "durata": 4.6
   },
   {
     "id": "1-ZCVzG1I1GgWGYdlr6rj1rWU5pT94R4p",
     "tipo": "Parenzo",
     "titolo": "Sniffata",
     "file": "audio/Parenzo_sniffa.mp3",
-    "ogg": "ogg/Parenzo_sniffa.ogg"
+    "ogg": "ogg/Parenzo_sniffa.ogg",
+    "durata": 5.4
   },
   {
     "id": "1aH1r3Xe9OP8XbcV2ee_sThBG0_NxK9Xt",
     "tipo": "Parenzo",
     "titolo": "Parenzo stai zitto",
     "file": "audio/parenzo_zitto.mp3",
-    "ogg": "ogg/parenzo_zitto.ogg"
+    "ogg": "ogg/parenzo_zitto.ogg",
+    "durata": 5.7
   },
   {
     "id": "1nIfU02mWXA3BjZnBK8Nd3FHd-uTw5F7p",
     "tipo": "Parenzo",
     "titolo": "Parenzo vs Bezos",
     "file": "audio/ParenzovsBesos.mp3",
-    "ogg": "ogg/ParenzovsBesos.ogg"
+    "ogg": "ogg/ParenzovsBesos.ogg",
+    "durata": 2.5
   },
   {
     "id": "1qj4iweI24b-n8cdF7yqdgjFK_belUUUu",
     "tipo": "varie",
     "titolo": "verso pavoni",
     "file": "audio/pavoni.mp3",
-    "ogg": "ogg/pavoni.ogg"
+    "ogg": "ogg/pavoni.ogg",
+    "durata": 1.6
   },
   {
     "id": "1N_6Y5mszI23tu-TTCjqOBPuDmETiNelC",
     "tipo": "Alessio Lizzio ?",
     "titolo": "pazzo per Gesù",
     "file": "audio/pazzo_per_gesu.mp3",
-    "ogg": "ogg/pazzo_per_gesu.ogg"
+    "ogg": "ogg/pazzo_per_gesu.ogg",
+    "durata": 3.3
   },
   {
     "id": "1HICVOwrRcYFSEm0k8J7IB40RNrMu_oAg",
     "tipo": "Papa",
     "titolo": "è un peccato grave",
     "file": "audio/peccato_grave.mp3",
-    "ogg": "ogg/peccato_grave.ogg"
+    "ogg": "ogg/peccato_grave.ogg",
+    "durata": 2.0
   },
   {
     "id": "1IY84mhffeM7jy8HHlleewAX9EyZL9NFQ",
     "tipo": "Spatalino",
     "titolo": "Perché!",
     "file": "audio/perche.mp3",
-    "ogg": "ogg/perche.ogg"
+    "ogg": "ogg/perche.ogg",
+    "durata": 1.1
   },
   {
     "id": "1QzyIgmuVvtuDZfUwwpyetoJj1oOEZpQS",
     "tipo": "Wanna Marchi",
     "titolo": "Perché i coglioni...",
     "file": "audio/perche_vanno.mp3",
-    "ogg": "ogg/perche_vanno.ogg"
+    "ogg": "ogg/perche_vanno.ogg",
+    "durata": 3.5
   },
   {
     "id": "1OmeFuVCaRbshGF7IPpUjBaZVPreJFvPj",
     "tipo": "intro",
     "titolo": "che piace la storia",
     "file": "audio/piace_la_storia.mp3",
-    "ogg": "ogg/piace_la_storia.ogg"
+    "ogg": "ogg/piace_la_storia.ogg",
+    "durata": 4.9
   },
   {
     "id": "1epRBCDiGGpP-KmnYf6aI3cxHk77UObtR",
     "tipo": "Cruciani",
     "titolo": "Piantedosi?",
     "file": "audio/piantedosi_presente.mp3",
-    "ogg": "ogg/piantedosi_presente.ogg"
+    "ogg": "ogg/piantedosi_presente.ogg",
+    "durata": 8.2
   },
   {
     "id": "1KmNnexA9fAbcec31GqJf4hoUY5_z9GIS",
     "tipo": "Cruciani",
     "titolo": "tu sei pieno di canne",
     "file": "audio/pieno_di_canne.mp3",
-    "ogg": "ogg/pieno_di_canne.ogg"
+    "ogg": "ogg/pieno_di_canne.ogg",
+    "durata": 4.4
   },
   {
     "id": "10TCf2_2Iu_OS5BnrfRaDEYgSYXhcLahA",
     "tipo": "Emilia Clementi",
     "titolo": "Emilia Clementi iban",
     "file": "audio/Pina_Pitone.mp3",
-    "ogg": "ogg/Pina_Pitone.ogg"
+    "ogg": "ogg/Pina_Pitone.ogg",
+    "durata": 4.9
   },
   {
     "id": "1hZ2Zjw5aBL-OV9hHB8WE-WP2t5ds1OCa",
     "tipo": "Feltri",
     "titolo": "pistola stai zitto!",
     "file": "audio/pistola_zitto.mp3",
-    "ogg": "ogg/pistola_zitto.ogg"
+    "ogg": "ogg/pistola_zitto.ogg",
+    "durata": 1.8
   },
   {
     "id": "1tbyf8bB2_16itbXo1D_6LBoWSTNHfSXC",
     "tipo": "Parenzo",
     "titolo": "il più schifoso",
     "file": "audio/piu_schifoso.mp3",
-    "ogg": "ogg/piu_schifoso.ogg"
+    "ogg": "ogg/piu_schifoso.ogg",
+    "durata": 1.8
   },
   {
     "id": "1uazkjWXeeFSOZ0SLAd01dvEeAFcljN9G",
     "tipo": "Mieli Cruciani",
     "titolo": "Politologo",
     "file": "audio/politologo.mp3",
-    "ogg": "ogg/politologo.ogg"
+    "ogg": "ogg/politologo.ogg",
+    "durata": 1.2
   },
   {
     "id": "1C5KIZSlry9bBErFDqqSwRKS0tifTnzaZ",
     "tipo": "Porro",
     "titolo": "porca di quella puttana",
     "file": "audio/porca_putt.mp3",
-    "ogg": "ogg/porca_putt.ogg"
+    "ogg": "ogg/porca_putt.ogg",
+    "durata": 2.6
   },
   {
     "id": "1b6CyN2o7oAXGMoupWyw9H_FZQUG0xDGQ",
     "tipo": "Jonathan da Prato",
     "titolo": "porceddu",
     "file": "audio/porceddu.mp3",
-    "ogg": "ogg/porceddu.ogg"
+    "ogg": "ogg/porceddu.ogg",
+    "durata": 4.9
   },
   {
     "id": "1up4rXDn4DMKaKFGedxOU7iEhXkWYei-d",
     "tipo": "Parenzo Porro",
     "titolo": "Porroooo",
     "file": "audio/porrooo.mp3",
-    "ogg": "ogg/porrooo.ogg"
+    "ogg": "ogg/porrooo.ogg",
+    "durata": 3.8
   },
   {
     "id": "1nTWSZu4n0QrmCZqN4PXpeNFKn1hLcb40",
     "tipo": "Richard Benson",
     "titolo": "è possibilissimo",
     "file": "audio/possibilissimo.mp3",
-    "ogg": "ogg/possibilissimo.ogg"
+    "ogg": "ogg/possibilissimo.ogg",
+    "durata": 1.4
   },
   {
     "id": "1279jfU29aFwT_3CQ42z1BvQfXg5wq5ZG",
     "tipo": "Papa",
     "titolo": "la possibilità c'è",
     "file": "audio/possibilita.mp3",
-    "ogg": "ogg/possibilita.ogg"
+    "ogg": "ogg/possibilita.ogg",
+    "durata": 1.8
   },
   {
     "id": "1V0YvVLp7-9oyfurdZgouRz6GEjyxNAI9",
     "tipo": "Parenzo",
     "titolo": "posso?",
     "file": "audio/posso.mp3",
-    "ogg": "ogg/posso.ogg"
+    "ogg": "ogg/posso.ogg",
+    "durata": 1.1
   },
   {
     "id": "1TmE08hKqCzy0fP-Jpr4JTFLkg3bU0JLX",
     "tipo": "Feltri Del Debbio",
     "titolo": "posso dire la verità",
     "file": "audio/posso_dire.mp3",
-    "ogg": "ogg/posso_dire.ogg"
+    "ogg": "ogg/posso_dire.ogg",
+    "durata": 7.8
   },
   {
     "id": "12YrMjq0eGOGj4tp3cbDX1A0flEapDeJ6",
     "tipo": "Feltri",
     "titolo": "povero negro",
     "file": "audio/povero_negro.mp3",
-    "ogg": "ogg/povero_negro.ogg"
+    "ogg": "ogg/povero_negro.ogg",
+    "durata": 1.1
   },
   {
     "id": "1GFGwW2uMLSEcQS4u4wcGpoBd6pWM_oUZ",
     "tipo": "varie",
     "titolo": "presente!",
     "file": "audio/presente.mp3",
-    "ogg": "ogg/presente.ogg"
+    "ogg": "ogg/presente.ogg",
+    "durata": 1.2
   },
   {
     "id": "1-9g5kRM4NocyrJQNHOUcvk5LtXjB-QmQ",
     "tipo": "Barisoni Cruciani",
     "titolo": "il prezzo del sapone",
     "file": "audio/prezzo_sapone.mp3",
-    "ogg": "ogg/prezzo_sapone.ogg"
+    "ogg": "ogg/prezzo_sapone.ogg",
+    "durata": 6.0
   },
   {
     "id": "1I9ep--kQUyh_5o1ukV0X3LZh-7Eu5tDN",
     "tipo": "Parenzo Freccero",
     "titolo": "prime time",
     "file": "audio/prime_time.mp3",
-    "ogg": "ogg/prime_time.ogg"
+    "ogg": "ogg/prime_time.ogg",
+    "durata": 0.9
   },
   {
     "id": "1WMPPubVQgKT0Gt4tlrVtljlnczOcVL7w",
     "tipo": "Salvini",
     "titolo": "un profumo di hamburger",
     "file": "audio/profumo_hamburger.mp3",
-    "ogg": "ogg/profumo_hamburger.ogg"
+    "ogg": "ogg/profumo_hamburger.ogg",
+    "durata": 1.9
   },
   {
     "id": "1YpP0qQhOISMmwuw3vdHxDQjmjMSTtsHF",
     "tipo": "Naf",
     "titolo": "pronto buonasera",
     "file": "audio/pronto_buonasera.mp3",
-    "ogg": "ogg/pronto_buonasera.ogg"
+    "ogg": "ogg/pronto_buonasera.ogg",
+    "durata": 2.0
   },
   {
     "id": "1sz17qWE3J7ZI7y_BMEo6cSXBoimwXzho",
     "tipo": "Parenzo",
     "titolo": "francamente proverei il trans",
     "file": "audio/proverei_il_trans.mp3",
-    "ogg": "ogg/proverei_il_trans.ogg"
+    "ogg": "ogg/proverei_il_trans.ogg",
+    "durata": 1.6
   },
   {
     "id": "1MoasAuZE1CY8iYUIKMojzJxbondGfzi4",
     "tipo": "Feltri",
     "titolo": "a pucchiac",
     "file": "audio/pucchiac.mp3",
-    "ogg": "ogg/pucchiac.ogg"
+    "ogg": "ogg/pucchiac.ogg",
+    "durata": 1.0
   },
   {
     "id": "1t17I0C6r1bf5Fre34yrB633sZaiwp8sF",
     "tipo": "vari",
     "titolo": "E mi faccio una pugnetta",
     "file": "audio/pugnetta.mp3",
-    "ogg": "ogg/pugnetta.ogg"
+    "ogg": "ogg/pugnetta.ogg",
+    "durata": 2.4
   },
   {
     "id": "1KBfi-5OiHgM0PvCGqmJ8cJVxvq-An7UU",
     "tipo": "Mario Giordano",
     "titolo": "QR Code",
     "file": "audio/qr_code.mp3",
-    "ogg": "ogg/qr_code.ogg"
+    "ogg": "ogg/qr_code.ogg",
+    "durata": 2.0
   },
   {
     "id": "1xeRqid8bDPfqNwxz1oLCOBPjuvrsyT1A",
     "tipo": "covid",
     "titolo": "Amò quanto mi ami, tutta la vita!",
     "file": "audio/quanto_mi_ami.mp3",
-    "ogg": "ogg/quanto_mi_ami.ogg"
+    "ogg": "ogg/quanto_mi_ami.ogg",
+    "durata": 4.7
   },
   {
     "id": "1D2q7xxViH6sPhOfhz8y_aW97V0QPcway",
     "tipo": "intro",
     "titolo": "Questo programma",
     "file": "audio/questo_programma.mp3",
-    "ogg": "ogg/questo_programma.ogg"
+    "ogg": "ogg/questo_programma.ogg",
+    "durata": 10.5
   },
   {
     "id": "1yc9IhSWaeVpOs-jJ-ufZ0anfmQXU93ay",
     "tipo": "Giuseppe Ricci",
     "titolo": "questo stronzo a fianco a te",
     "file": "audio/questo_stronzo.mp3",
-    "ogg": "ogg/questo_stronzo.ogg"
+    "ogg": "ogg/questo_stronzo.ogg",
+    "durata": 3.9
   },
   {
     "id": "1XLe28Fjr0HuKAoDHRZx_DUN4zxX8h7IQ",
     "tipo": "Zanasi Parenzo",
     "titolo": "raccogli la merda stronzo",
     "file": "audio/raccogli.mp3",
-    "ogg": "ogg/raccogli.ogg"
+    "ogg": "ogg/raccogli.ogg",
+    "durata": 2.1
   },
   {
     "id": "1_wYiBvhblLAmglX-jy4dUzZ5_m0E9OAZ",
     "tipo": "Parenzo",
     "titolo": "è radio Predappio",
     "file": "audio/radio_predappio.mp3",
-    "ogg": "ogg/radio_predappio.ogg"
+    "ogg": "ogg/radio_predappio.ogg",
+    "durata": 1.0
   },
   {
     "id": "1AZ5NweWB2PwrObYPIAFsF5l3ixDffR2h",
     "tipo": "Parenzo",
     "titolo": "i Pinguini Tattici nucleari danno ragione",
     "file": "audio/ragione_parenzo.mp3",
-    "ogg": "ogg/ragione_parenzo.ogg"
+    "ogg": "ogg/ragione_parenzo.ogg",
+    "durata": 2.7
   },
   {
     "id": "1GGlK1Pa4RTV6Uu7zZbJD_G47tlJg-n_w",
     "tipo": "Red Ronnie",
     "titolo": "verso di liberazione",
     "file": "audio/red_libero.mp3",
-    "ogg": "ogg/red_libero.ogg"
+    "ogg": "ogg/red_libero.ogg",
+    "durata": 2.1
   },
   {
     "id": "1FscXrFu9ttNbiQJ9zt85LiW7xytUWQLp",
     "tipo": "Red Ronnie",
     "titolo": "mamma mia ragazzi",
     "file": "audio/red_mamma_mia.mp3",
-    "ogg": "ogg/red_mamma_mia.ogg"
+    "ogg": "ogg/red_mamma_mia.ogg",
+    "durata": 1.3
   },
   {
     "id": "1jUcvHCEf7FvMLBEivlLNgTnQgSgpa3_3",
     "tipo": "regia Parenzo",
     "titolo": "regia del cazzo",
     "file": "audio/regia_del_cazzo.mp3",
-    "ogg": "ogg/regia_del_cazzo.ogg"
+    "ogg": "ogg/regia_del_cazzo.ogg",
+    "durata": 4.7
   },
   {
     "id": "1XK2k5MeDYVNVl7PSiObaSjwmetHtWHzC",
     "tipo": "Nevio lo stirato",
     "titolo": "è regolare",
     "file": "audio/regolare.mp3",
-    "ogg": "ogg/regolare.ogg"
+    "ogg": "ogg/regolare.ogg",
+    "durata": 0.9
   },
   {
     "id": "1iCXR9b8s8_DRtI6q5n5qS1d4V0IxrSu5",
     "tipo": "Mario Giordano",
     "titolo": "remigrazione remigrazione",
     "file": "audio/remigrazione_Giordano.mp3",
-    "ogg": "ogg/remigrazione_Giordano.ogg"
+    "ogg": "ogg/remigrazione_Giordano.ogg",
+    "durata": 7.0
   },
   {
     "id": "1A0QAyP8eHS6Jj-jJj1H5KAxk3Q1JQPuG",
     "tipo": "Paolo Sizzi",
     "titolo": "la retta via",
     "file": "audio/retta_via.mp3",
-    "ogg": "ogg/retta_via.ogg"
+    "ogg": "ogg/retta_via.ogg",
+    "durata": 2.5
   },
   {
     "id": "1NC-LQiESPbr-5SkjgmZ-RGqT-nYpaXwP",
     "tipo": "Marco Violi",
     "titolo": "ricchione",
     "file": "audio/ricchione.mp3",
-    "ogg": "ogg/ricchione.ogg"
+    "ogg": "ogg/ricchione.ogg",
+    "durata": 1.2
   },
   {
     "id": "1HzkCZB-lqNR5fOdKa7iA5vNg5K8mRpe6",
     "tipo": "Scek Nur",
     "titolo": "Risata Scek Nur",
     "file": "audio/risata_scek.mp3",
-    "ogg": "ogg/risata_scek.ogg"
+    "ogg": "ogg/risata_scek.ogg",
+    "durata": 2.3
   },
   {
     "id": "1R2rEAUzgs2u9OSoJp1TU8nLWyNszxzRs",
     "tipo": "Santanché",
     "titolo": "Fatti i cazzi tuoi",
     "file": "audio/rom_santanche.mp3",
-    "ogg": "ogg/rom_santanche.ogg"
+    "ogg": "ogg/rom_santanche.ogg",
+    "durata": 1.8
   },
   {
     "id": "11v5Ut5O5_MxId53CfckqXD1EmtZnNkjX",
     "tipo": "vari",
     "titolo": "I rosari",
     "file": "audio/rosari.mp3",
-    "ogg": "ogg/rosari.ogg"
+    "ogg": "ogg/rosari.ogg",
+    "durata": 3.2
   },
   {
     "id": "1LY4M6ODU_3oTXgqbB05rw9VEOUbvz9hp",
     "tipo": "Mario Giordano",
     "titolo": "ruspa e taser",
     "file": "audio/ruspa_e_taser.mp3",
-    "ogg": "ogg/ruspa_e_taser.ogg"
+    "ogg": "ogg/ruspa_e_taser.ogg",
+    "durata": 5.3
   },
   {
     "id": "1uSu6ixVIyU26vV9FxFBlekE0mbtW-CwX",
     "tipo": "Mario Giordano",
     "titolo": "ruspa ruspa ruspa",
     "file": "audio/ruspa_ruspa_ruspa.mp3",
-    "ogg": "ogg/ruspa_ruspa_ruspa.ogg"
+    "ogg": "ogg/ruspa_ruspa_ruspa.ogg",
+    "durata": 4.2
   },
   {
     "id": "1ZSy0U7NxkUksElgoAIGRgUEVrZliNIYr",
     "tipo": "varie",
     "titolo": "Sabbatai Zevi",
     "file": "audio/sabbatai_zevi.mp3",
-    "ogg": "ogg/sabbatai_zevi.ogg"
+    "ogg": "ogg/sabbatai_zevi.ogg",
+    "durata": 2.2
   },
   {
     "id": "1RC6VoXBaGlHgIIj99h6TEUsS59BWZVxr",
     "tipo": "Salvini",
     "titolo": "grazie",
     "file": "audio/Salvini_grazie.mp3",
-    "ogg": "ogg/Salvini_grazie.ogg"
+    "ogg": "ogg/Salvini_grazie.ogg",
+    "durata": 1.0
   },
   {
     "id": "1Hwudw_EZxr_c0gMqPS0oC2ZI0l4JNbL4",
     "tipo": "Paola Saulino",
     "titolo": "Paola Saulino ha voglia di...",
     "file": "audio/Saulino.mp3",
-    "ogg": "ogg/Saulino.ogg"
+    "ogg": "ogg/Saulino.ogg",
+    "durata": 1.9
   },
   {
     "id": "1LgGofroJ6g8c5ZhjsKVqx3VQ5jNS7lRv",
     "tipo": "varie",
     "titolo": "sciacquone",
     "file": "audio/sciacquone.mp3",
-    "ogg": "ogg/sciacquone.ogg"
+    "ogg": "ogg/sciacquone.ogg",
+    "durata": 3.6
   },
   {
     "id": "1YZxbR8ytoqXueFro_zyTji3l5zadwzQh",
     "tipo": "vari",
     "titolo": "Scrivete",
     "file": "audio/scrivete.mp3",
-    "ogg": "ogg/scrivete.ogg"
+    "ogg": "ogg/scrivete.ogg",
+    "durata": 3.0
   },
   {
     "id": "1UHvNhiaSW_4vKlfUYcCz7rQdgRzHWkrx",
     "tipo": "varie",
     "titolo": "seeee",
     "file": "audio/seeee.mp3",
-    "ogg": "ogg/seeee.ogg"
+    "ogg": "ogg/seeee.ogg",
+    "durata": 1.2
   },
   {
     "id": "1Nx02j-aUnzblyw46NxaWlzcPwGX0PmiP",
     "tipo": "Richard Benson",
     "titolo": "sei cambiata",
     "file": "audio/sei_cambiata.mp3",
-    "ogg": "ogg/sei_cambiata.ogg"
+    "ogg": "ogg/sei_cambiata.ogg",
+    "durata": 1.0
   },
   {
     "id": "1QlyIsjxlUmSNwwZ3EvX-6ANfNyutJeoi",
     "tipo": "Cruciani",
     "titolo": "sei lento",
     "file": "audio/sei_lento.mp3",
-    "ogg": "ogg/sei_lento.ogg"
+    "ogg": "ogg/sei_lento.ogg",
+    "durata": 1.6
   },
   {
     "id": "148Jw0g_KX9rH4ASVNe1-OQf_qaVOzSMs",
     "tipo": "Semproni",
     "titolo": "Semproni e la nerchia",
     "file": "audio/semproni.mp3",
-    "ogg": "ogg/semproni.ogg"
+    "ogg": "ogg/semproni.ogg",
+    "durata": 1.2
   },
   {
     "id": "1zFv-hUj1nhfKTTNJ-gHwDS2SdZu1mZEd",
     "tipo": "Parenzo Barbuto",
     "titolo": "il sesto libro!",
     "file": "audio/sesto_libro.mp3",
-    "ogg": "ogg/sesto_libro.ogg"
+    "ogg": "ogg/sesto_libro.ogg",
+    "durata": 2.7
   },
   {
     "id": "1uNuR99u28W7qwGaXZN_0XFAhrV2SC8_e",
     "tipo": "Pina su Parenzo",
     "titolo": "si però ma",
     "file": "audio/si_pero_ma.mp3",
-    "ogg": "ogg/si_pero_ma.ogg"
+    "ogg": "ogg/si_pero_ma.ogg",
+    "durata": 1.7
   },
   {
     "id": "1KkQwQG_6Gfug9DRsOs4HfCo_T9cUEtrz",
     "tipo": "varie Annarita Briganti",
     "titolo": "si toro si",
     "file": "audio/si_toro_si.mp3",
-    "ogg": "ogg/si_toro_si.ogg"
+    "ogg": "ogg/si_toro_si.ogg",
+    "durata": 1.7
   },
   {
     "id": "1EPTnac_fVwdDUcslVpojEZoMeg69hTdV",
     "tipo": "canzone",
     "titolo": "jingle La7 (secondo)",
     "file": "audio/sigla_la7.mp3",
-    "ogg": "ogg/sigla_la7.ogg"
+    "ogg": "ogg/sigla_la7.ogg",
+    "durata": 1.0
   },
   {
     "id": "1lbYMbvLwE9dDhuHGKUqBySI35SfTg0X7",
     "tipo": "Brindisi Lavrov",
     "titolo": "signor ministro grazie",
     "file": "audio/signorministrograzie.mp3",
-    "ogg": "ogg/signorministrograzie.ogg"
+    "ogg": "ogg/signorministrograzie.ogg",
+    "durata": 1.4
   },
   {
     "id": "1caDclx38imNtYMgsn9xk5hTDJuXSwjwT",
     "tipo": "Matrella",
     "titolo": "Si si",
     "file": "audio/sisi.mp3",
-    "ogg": "ogg/sisi.ogg"
+    "ogg": "ogg/sisi.ogg",
+    "durata": 1.7
   },
   {
     "id": "18VeQhwfCGdqY8B3UX_zQKiVoOnQCG60Z",
     "tipo": "Parenzo",
     "titolo": "Si si giusto",
     "file": "audio/sisigiusto.mp3",
-    "ogg": "ogg/sisigiusto.ogg"
+    "ogg": "ogg/sisigiusto.ogg",
+    "durata": 1.1
   },
   {
     "id": "1niehPPeHc8lrk17nJ05LxdS4lTvfjm7j",
     "tipo": "Parenzo",
     "titolo": "SI SI SI",
     "file": "audio/sisisi.mp3",
-    "ogg": "ogg/sisisi.ogg"
+    "ogg": "ogg/sisisi.ogg",
+    "durata": 2.7
   },
   {
     "id": "1YGDSbrBgveK8bNuPansEBjnNIyrgfTyf",
     "tipo": "regia Parenzo",
     "titolo": "slurp regia del cazzo",
     "file": "audio/slurp_regia_del_cazzo.mp3",
-    "ogg": "ogg/slurp_regia_del_cazzo.ogg"
+    "ogg": "ogg/slurp_regia_del_cazzo.ogg",
+    "durata": 5.4
   },
   {
     "id": "1UcHXer724J2q2bE7Z_wgUE62PJlqho8n",
     "tipo": "varie Parenzo",
     "titolo": "slurp slurp",
     "file": "audio/slurp_slurp.mp3",
-    "ogg": "ogg/slurp_slurp.ogg"
+    "ogg": "ogg/slurp_slurp.ogg",
+    "durata": 2.4
   },
   {
     "id": "13kN9OBN4ne9AMHs5O1ZWHk9folFjmzl3",
     "tipo": "Matrella covid",
     "titolo": "sono veleno",
     "file": "audio/sono_veleno.mp3",
-    "ogg": "ogg/sono_veleno.ogg"
+    "ogg": "ogg/sono_veleno.ogg",
+    "durata": 1.1
   },
   {
     "id": "1-PcpsT32NcYMxXxbTMHJ43bG4etNbfUk",
     "tipo": "Spatalino",
     "titolo": "è novità",
     "file": "audio/Spatalino_novita.mp3",
-    "ogg": "ogg/Spatalino_novita.ogg"
+    "ogg": "ogg/Spatalino_novita.ogg",
+    "durata": 3.1
   },
   {
     "id": "1S9zlWlLkRcF7AwVVUKnn8YWJWDPWvisw",
     "tipo": "Spatalino",
     "titolo": "Gli scooter della Polizia",
     "file": "audio/spatalino_scooter.mp3",
-    "ogg": "ogg/spatalino_scooter.ogg"
+    "ogg": "ogg/spatalino_scooter.ogg",
+    "durata": 4.4
   },
   {
     "id": "11gEjqUt3Nixf6bY35hnK8YITQ1n2zYHs",
     "tipo": "Lacerenza",
     "titolo": "spingere poveri!",
     "file": "audio/spingere_poveri.mp3",
-    "ogg": "ogg/spingere_poveri.ogg"
+    "ogg": "ogg/spingere_poveri.ogg",
+    "durata": 2.0
   },
   {
     "id": "1tQa-EYjypLBxYJV2hlYJzll_tVXbL0eG",
     "tipo": "Salvini",
     "titolo": "Stancotto",
     "file": "audio/stancotto.mp3",
-    "ogg": "ogg/stancotto.ogg"
+    "ogg": "ogg/stancotto.ogg",
+    "durata": 3.1
   },
   {
     "id": "1r-ZjNIznn0Yxpf_gtQ_59LuPNWJX3R-h",
     "tipo": "Parenzo",
     "titolo": "starnuto",
     "file": "audio/starnuto_parenzo.mp3",
-    "ogg": "ogg/starnuto_parenzo.ogg"
+    "ogg": "ogg/starnuto_parenzo.ogg",
+    "durata": 1.8
   },
   {
     "id": "1KN4KVgtuoMJj9e1hwVX5x0AYAEcAZ5dG",
     "tipo": "Emilia Clementi",
     "titolo": "Io potevo essere stipendiata",
     "file": "audio/stipendiata.mp3",
-    "ogg": "ogg/stipendiata.ogg"
+    "ogg": "ogg/stipendiata.ogg",
+    "durata": 1.8
   },
   {
     "id": "1jiZpK__yFg1Eg0weCyePv5OcxrSarvMF",
     "tipo": "Rita De Crescenzo",
     "titolo": "sto scioccata",
     "file": "audio/sto_scioccata.mp3",
-    "ogg": "ogg/sto_scioccata.ogg"
+    "ogg": "ogg/sto_scioccata.ogg",
+    "durata": 1.3
   },
   {
     "id": "1HhVd2zg3kNu7vCPrTrWwPOETx_CAwx0_",
     "tipo": "Parenzo Mauro da Mantova",
     "titolo": "stupido stupido stupido",
     "file": "audio/stupido_stupido.mp3",
-    "ogg": "ogg/stupido_stupido.ogg"
+    "ogg": "ogg/stupido_stupido.ogg",
+    "durata": 10.9
   },
   {
     "id": "13sinpZodEPafelzPl5k8Gg1EM3mmy3o2",
     "tipo": "Draghi",
     "titolo": "Si ad entrambe le domande",
     "file": "audio/sì ad entrambe le domande.mp3",
-    "ogg": "ogg/sì ad entrambe le domande.ogg"
+    "ogg": "ogg/sì ad entrambe le domande.ogg",
+    "durata": 2.9
   },
   {
     "id": "1TbXa4a9LloAklEMsLIxiDBph9Tq3qOpE",
     "tipo": "canzone",
     "titolo": "tarantella napoletana",
     "file": "audio/tarantella.mp3",
-    "ogg": "ogg/tarantella.ogg"
+    "ogg": "ogg/tarantella.ogg",
+    "durata": 3.7
   },
   {
     "id": "1YLNb2QSpfpzyuPETbqs49kx1HFZ_hGGi",
     "tipo": "canzone",
     "titolo": "prima nota",
     "file": "audio/tarantella_nota.mp3",
-    "ogg": "ogg/tarantella_nota.ogg"
+    "ogg": "ogg/tarantella_nota.ogg",
+    "durata": 0.4
   },
   {
     "id": "1_TMDMaFDg1VdO6sy_8gquoUspIzLsXW0",
     "tipo": "Carmela",
     "titolo": "a te ti piace caz...",
     "file": "audio/ti_piace_caz.mp3",
-    "ogg": "ogg/ti_piace_caz.ogg"
+    "ogg": "ogg/ti_piace_caz.ogg",
+    "durata": 1.9
   },
   {
     "id": "11Z7B-xHKGNelGGgOODIzuYAt82-bD2CC",
     "tipo": "Porro",
     "titolo": "Toc Toc",
     "file": "audio/TOC TOC.mp3",
-    "ogg": "ogg/TOC TOC.ogg"
+    "ogg": "ogg/TOC TOC.ogg",
+    "durata": 0.9
   },
   {
     "id": "1v0UzaWZ81qPIija9GVuqAj6v9URDyLTY",
     "tipo": "Spatalino",
     "titolo": "Topo gigio",
     "file": "audio/Topo gigio.mp3",
-    "ogg": "ogg/Topo gigio.ogg"
+    "ogg": "ogg/Topo gigio.ogg",
+    "durata": 2.1
   },
   {
     "id": "1lBcZsq7y9MT4uHfEdqh1h8rtfPjvEM0f",
     "tipo": "Giuseppe Ricci",
     "titolo": "tossetta Ricci",
     "file": "audio/tossetta_ricci.mp3",
-    "ogg": "ogg/tossetta_ricci.ogg"
+    "ogg": "ogg/tossetta_ricci.ogg",
+    "durata": 0.8
   },
   {
     "id": "1tx97LbCeEjNzhMk6wjwXzS9gXlkDcMQe",
     "tipo": "Parenzo",
     "titolo": "trasmissione di merda",
     "file": "audio/trasmissione_merda.mp3",
-    "ogg": "ogg/trasmissione_merda.ogg"
+    "ogg": "ogg/trasmissione_merda.ogg",
+    "durata": 2.8
   },
   {
     "id": "13XHiBfHgfUDqqD8EPpZR3lyQ549bmJFg",
     "tipo": "vari",
     "titolo": "un branco di truffatori, l'INPS",
     "file": "audio/truffatori_INPS.mp3",
-    "ogg": "ogg/truffatori_INPS.ogg"
+    "ogg": "ogg/truffatori_INPS.ogg",
+    "durata": 6.6
   },
   {
     "id": "1wVC3jGJuYUXpb-eSVc3EnSfmPF1rqvxx",
     "tipo": "Trump Parenzo",
     "titolo": "Mr Parenzo kissing...",
     "file": "audio/Trump_Parenzo.mp3",
-    "ogg": "ogg/Trump_Parenzo.ogg"
+    "ogg": "ogg/Trump_Parenzo.ogg",
+    "durata": 8.0
   },
   {
     "id": "1t2eVEyUsmc_i8iV9mVrj8z6S--y9VxuW",
     "tipo": "Parenzo",
     "titolo": "tu sei grave",
     "file": "audio/tu_sei_grave.mp3",
-    "ogg": "ogg/tu_sei_grave.ogg"
+    "ogg": "ogg/tu_sei_grave.ogg",
+    "durata": 1.2
   },
   {
     "id": "17FxyimxCpCXRv1jYJjS24aJXVDUsAS4h",
     "tipo": "Elenoire Ferruzzi",
     "titolo": "uauaua",
     "file": "audio/uauaua.mp3",
-    "ogg": "ogg/uauaua.ogg"
+    "ogg": "ogg/uauaua.ogg",
+    "durata": 1.1
   },
   {
     "id": "1enjhUwFzGPM1M1JBKRLM6Hqj5-tYPXvm",
     "tipo": "rider",
     "titolo": "Ue Ue",
     "file": "audio/ueue.mp3",
-    "ogg": "ogg/ueue.ogg"
+    "ogg": "ogg/ueue.ogg",
+    "durata": 2.0
   },
   {
     "id": "1VT4X3Kyio4STABJlxgtaZXFuuvhfvvC1",
     "tipo": "Cruciani",
     "titolo": "un applauso!",
     "file": "audio/un_applauso.mp3",
-    "ogg": "ogg/un_applauso.ogg"
+    "ogg": "ogg/un_applauso.ogg",
+    "durata": 1.8
   },
   {
     "id": "1mgEVy_iQNL8DRBTml2o7NeNfnthKFVqI",
     "tipo": "Brosio",
     "titolo": "È una vergogna!",
     "file": "audio/una_vergogna.mp3",
-    "ogg": "ogg/una_vergogna.ogg"
+    "ogg": "ogg/una_vergogna.ogg",
+    "durata": 1.2
   },
   {
     "id": "1wEVzCH2aysEY0zDYcFm1_zOyjaobD20G",
     "tipo": "Luttwak",
     "titolo": "è obbligatorio urlare?",
     "file": "audio/urlare_luttwak.mp3",
-    "ogg": "ogg/urlare_luttwak.ogg"
+    "ogg": "ogg/urlare_luttwak.ogg",
+    "durata": 3.5
   },
   {
     "id": "1zhw0HIm8O-g5XG5TRqecYofHJHoQH_vl",
     "tipo": "Demone Scimmia",
     "titolo": "Urlo Demone",
     "file": "audio/urlo_demone_mauro.mp3",
-    "ogg": "ogg/urlo_demone_mauro.ogg"
+    "ogg": "ogg/urlo_demone_mauro.ogg",
+    "durata": 2.6
   },
   {
     "id": "1J4jnd_i9YJ0FPQqkbbQtIIVO_Jchwygz",
     "tipo": "Mirkoro",
     "titolo": "uuuuu",
     "file": "audio/uuuu.mp3",
-    "ogg": "ogg/uuuu.ogg"
+    "ogg": "ogg/uuuu.ogg",
+    "durata": 0.6
   },
   {
     "id": "1KAxzqpck1pGcBJr3eIB4z_cjE1cMJgV0",
     "tipo": "Wanna Marchi",
     "titolo": "vada via!",
     "file": "audio/vada_via.mp3",
-    "ogg": "ogg/vada_via.ogg"
+    "ogg": "ogg/vada_via.ogg",
+    "durata": 1.1
   },
   {
     "id": "1D1mQzmmqeZcjv8-zvdKanI9mkVrF5PU6",
     "tipo": "Pino Scotto",
     "titolo": "vaffanculo",
     "file": "audio/vafangulo.mp3",
-    "ogg": "ogg/vafangulo.ogg"
+    "ogg": "ogg/vafangulo.ogg",
+    "durata": 1.5
   },
   {
     "id": "1aL1_TrN5LNe1GHHw8XIiU0hUgom5X_RX",
     "tipo": "Scek Nur",
     "titolo": "vaff... zanzarosi",
     "file": "audio/vaff_zanzarosi.mp3",
-    "ogg": "ogg/vaff_zanzarosi.ogg"
+    "ogg": "ogg/vaff_zanzarosi.ogg",
+    "durata": 2.8
   },
   {
     "id": "15eC_PxJhLemQrBlO2E9Vk0XL06ytmVq7",
     "tipo": "varie",
     "titolo": "vai a fare in culo!",
     "file": "audio/vai_a_fare_in_culo.mp3",
-    "ogg": "ogg/vai_a_fare_in_culo.ogg"
+    "ogg": "ogg/vai_a_fare_in_culo.ogg",
+    "durata": 1.8
   },
   {
     "id": "1xFhUuDRrDnarJdUBtc-Xq6YvCDXPZDt1",
     "tipo": "Parenzo",
     "titolo": "Vergogna vergogna vergogna",
     "file": "audio/vergogna.mp3",
-    "ogg": "ogg/vergogna.ogg"
+    "ogg": "ogg/vergogna.ogg",
+    "durata": 2.3
   },
   {
     "id": "14uWtSipCcLI6IHcIagEZ0Qa7oe9f4Aco",
     "tipo": "Spatalino",
     "titolo": "vergognati",
     "file": "audio/vergognati.mp3",
-    "ogg": "ogg/vergognati.ogg"
+    "ogg": "ogg/vergognati.ogg",
+    "durata": 1.0
   },
   {
     "id": "1wMyKJfwrOKt9oNw-cSR-2I2dNsfF7dtF",
     "tipo": "Karima Moual",
     "titolo": "verso berbero",
     "file": "audio/verso_Moual.mp3",
-    "ogg": "ogg/verso_Moual.ogg"
+    "ogg": "ogg/verso_Moual.ogg",
+    "durata": 3.1
   },
   {
     "id": "1ESLEQwLDwPSL0oo4WbaVf1AdPvxHRsWA",
     "tipo": "ingegner Negri",
     "titolo": "Via, da questo canale",
     "file": "audio/via.mp3",
-    "ogg": "ogg/via.ogg"
+    "ogg": "ogg/via.ogg",
+    "durata": 2.7
   },
   {
     "id": "16oyvUXaX24ZdjCHXAdRnyDq_V51-rJ-3",
     "tipo": "Parenzo",
     "titolo": "via via via",
     "file": "audio/viaviavia.mp3",
-    "ogg": "ogg/viaviavia.ogg"
+    "ogg": "ogg/viaviavia.ogg",
+    "durata": 0.8
   },
   {
     "id": "16vZmacSIfaHWaU6B_mG3PtmgBiRs7417",
     "tipo": "Clizia De Rossi",
     "titolo": "vienimi dietro",
     "file": "audio/vienimi_dietro.mp3",
-    "ogg": "ogg/vienimi_dietro.ogg"
+    "ogg": "ogg/vienimi_dietro.ogg",
+    "durata": 2.6
   },
   {
     "id": "1UfWGCBh2MR4eyj_-SABIESxFDPKm9ZQA",
     "tipo": "Spatalino",
     "titolo": "viva la figa!",
     "file": "audio/viva la figa.mp3",
-    "ogg": "ogg/viva la figa.ogg"
+    "ogg": "ogg/viva la figa.ogg",
+    "durata": 1.3
   },
   {
     "id": "1aCWcEMO-YIuGwSEcwjntRQOP1TctsPKV",
     "tipo": "Spatalino",
     "titolo": "viva il cazzo!",
     "file": "audio/viva_il_cazzo.mp3",
-    "ogg": "ogg/viva_il_cazzo.ogg"
+    "ogg": "ogg/viva_il_cazzo.ogg",
+    "durata": 1.2
   },
   {
     "id": "1r9jk9l8b0XPwDOXlqRapTBT8of1gAT-z",
     "tipo": "Feltri",
     "titolo": "voglia di bestemmiare",
     "file": "audio/voglia_bestemmiare.mp3",
-    "ogg": "ogg/voglia_bestemmiare.ogg"
+    "ogg": "ogg/voglia_bestemmiare.ogg",
+    "durata": 2.4
   },
   {
     "id": "18O1O4DVDbLL7gi8RijQfZ0O3jjgJVBvq",
     "tipo": "Donato da Varese",
     "titolo": "Voglio Ratzinger!",
     "file": "audio/voglio_ratzinger.mp3",
-    "ogg": "ogg/voglio_ratzinger.ogg"
+    "ogg": "ogg/voglio_ratzinger.ogg",
+    "durata": 4.5
   },
   {
     "id": "1RHsTCwrJtSErQB0etoDFlbgt_hHJnQ0x",
     "tipo": "Brasiliano",
     "titolo": "Wuu",
     "file": "audio/wuuu.mp3",
-    "ogg": "ogg/wuuu.ogg"
+    "ogg": "ogg/wuuu.ogg",
+    "durata": 0.6
   },
   {
     "id": "1A0Y1YHx-PeBBRmlmo0eKlpkvxQwjlYVp",
     "tipo": "Zaia",
     "titolo": "Zaia chiama i veneti",
     "file": "audio/zaia.mp3",
-    "ogg": "ogg/zaia.ogg"
+    "ogg": "ogg/zaia.ogg",
+    "durata": 1.6
   },
   {
     "id": "100WvGY_LAoyt6Rx6nHfMRpu1RLEso9R6",
     "tipo": "Giorgia Meloni Del Debbio",
     "titolo": "zitto!",
     "file": "audio/zitto.mp3",
-    "ogg": "ogg/zitto.ogg"
+    "ogg": "ogg/zitto.ogg",
+    "durata": 1.0
   },
   {
     "id": "1LCx9S-_YOTu3ufMOe6RaLRKOOE7H5V9K",
     "tipo": "Pappalardo",
     "titolo": "E stai zitto Pino!",
     "file": "audio/zitto_Pino.mp3",
-    "ogg": "ogg/zitto_Pino.ogg"
+    "ogg": "ogg/zitto_Pino.ogg",
+    "durata": 1.3
   }
 ]
